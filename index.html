@@ -6,13 +6,13 @@
 <title>Sytnova — Clinical Site Network Portal</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800;14..32,900&family=Syne:wght@700;800&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800;14..32,900&display=swap" rel="stylesheet"/>
 <style>
 :root{
   --pink:#EB2F96;--purple:#722ED1;
   --grad:linear-gradient(90deg,#EB2F96,#722ED1);
   --grad135:linear-gradient(135deg,#EB2F96,#722ED1);
-  --fd:'Syne',sans-serif;--fb:'Inter',sans-serif;
+  --fb:'Inter',sans-serif;
   --ease:cubic-bezier(.4,0,.2,1);--t:.25s;
   --rsm:8px;--rmd:14px;--rlg:20px;--rxl:28px;--rfl:999px;
   --ok:#10B981;--warn:#F59E0B;--err:#F43F5E;
@@ -54,7 +54,7 @@ ul{list-style:none}
 .btn-g:focus-visible{outline:2px solid var(--purple);outline-offset:3px}
 .chip{display:inline-flex;align-items:center;gap:7px;padding:5px 14px;background:var(--card);border:1px solid var(--bdb);border-radius:var(--rfl);font-size:.72rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--t2)}
 .cd{width:6px;height:6px;background:var(--grad);border-radius:50%;flex-shrink:0}
-.stit{font-family:var(--fd);font-size:clamp(2rem,3.8vw,2.9rem);font-weight:800;line-height:1.12;letter-spacing:-.025em;color:var(--t1)}
+.stit{font-family:'Inter',sans-serif;font-size:clamp(2rem,3.8vw,2.9rem);font-weight:800;line-height:1.12;letter-spacing:-.025em;color:var(--t1)}
 .ssub{font-size:1.05rem;color:var(--t2);line-height:1.75;margin-top:14px;max-width:540px}
 
 /* REVEAL */
@@ -104,7 +104,7 @@ body::after{content:'';position:fixed;inset:0;z-index:9999;pointer-events:none;b
 .hl{animation:fu .7s var(--ease) both}
 .hbadge{display:inline-flex;align-items:center;gap:8px;padding:5px 14px 5px 7px;background:var(--card);border:1px solid var(--bdb);border-radius:var(--rfl);font-size:.73rem;font-weight:600;color:var(--t2);margin-bottom:26px}
 .hbi{width:22px;height:22px;border-radius:50%;background:var(--grad);display:flex;align-items:center;justify-content:center;flex-shrink:0}
-.hh1{font-family:var(--fd);font-size:clamp(2.5rem,5vw,3.9rem);font-weight:800;line-height:1.08;letter-spacing:-.03em;color:var(--t1)}
+.hh1{font-family:'Inter',sans-serif;font-size:clamp(2.5rem,5vw,3.9rem);font-weight:800;line-height:1.08;letter-spacing:-.03em;color:var(--t1)}
 .hsub{font-size:1.08rem;color:var(--t2);line-height:1.78;max-width:470px;margin-top:20px}
 .hctas{display:flex;align-items:center;gap:14px;margin-top:38px;flex-wrap:wrap}
 .htrust{display:flex;align-items:center;gap:12px;margin-top:38px;flex-wrap:wrap}
@@ -186,7 +186,7 @@ body::after{content:'';position:fixed;inset:0;z-index:9999;pointer-events:none;b
 .cnew::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:var(--grad)}
 .chead{display:flex;align-items:center;gap:10px;padding-bottom:20px;margin-bottom:20px;border-bottom:1px solid var(--bd)}
 .chico{width:36px;height:36px;border-radius:var(--rsm);display:flex;align-items:center;justify-content:center;font-size:1.1rem}
-.chico.o{background:var(--elev)}.chico.n{background:var(--grad)}
+.chico.o{background:var(--elev)}.chico.n{background:var(--grad)}.chico.n i,.chico.n .lucide,.chico.n svg{color:#fff!important;stroke:#fff!important}
 .chtit{font-size:1rem;font-weight:700}
 .chsub{font-size:.75rem;color:var(--t2);margin-top:2px}
 .citems{display:flex;flex-direction:column;gap:12px}
@@ -219,7 +219,7 @@ body::after{content:'';position:fixed;inset:0;z-index:9999;pointer-events:none;b
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:0;position:relative}
 .steps::before{content:'';position:absolute;top:36px;left:calc(16.67% + 18px);right:calc(16.67% + 18px);height:1px;background:linear-gradient(90deg,var(--purple),var(--pink));opacity:.35;z-index:0}
 .step{padding:0 20px;text-align:center;position:relative;z-index:1}
-.stepn{width:72px;height:72px;border-radius:50%;background:var(--card);border:1px solid var(--bdb);display:flex;align-items:center;justify-content:center;margin:0 auto 22px;font-family:var(--fd);font-size:1.4rem;font-weight:800;position:relative;transition:border-color var(--t) var(--ease),box-shadow var(--t) var(--ease)}
+.stepn{width:72px;height:72px;border-radius:50%;background:var(--card);border:1px solid var(--bdb);display:flex;align-items:center;justify-content:center;margin:0 auto 22px;font-family:'Inter',sans-serif;font-size:1.4rem;font-weight:800;position:relative;transition:border-color var(--t) var(--ease),box-shadow var(--t) var(--ease)}
 .stepn::after{content:'';position:absolute;inset:-4px;border-radius:50%;background:var(--grad);z-index:-1;opacity:0;transition:opacity var(--t) var(--ease)}
 .step:hover .stepn{border-color:transparent;box-shadow:0 0 0 3px rgba(114,46,209,.3)}
 .step:hover .stepn::after{opacity:.2}
@@ -260,7 +260,7 @@ body::after{content:'';position:fixed;inset:0;z-index:9999;pointer-events:none;b
 .stgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
 .stitem{text-align:center;padding:0 20px;border-right:1px solid var(--bd)}
 .stitem:last-child{border-right:none}
-.stbig{font-family:var(--fd);font-size:clamp(2.4rem,4vw,3.5rem);font-weight:800;line-height:1;background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:8px}
+.stbig{font-family:'Inter',sans-serif;font-size:clamp(2.4rem,4vw,3.5rem);font-weight:800;line-height:1;background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:8px}
 .stlbl{font-size:.875rem;color:var(--t2);font-weight:500;line-height:1.4}
 
 /* TESTIMONIALS */
@@ -287,7 +287,7 @@ body::after{content:'';position:fixed;inset:0;z-index:9999;pointer-events:none;b
 .pricecard.feat::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:var(--grad);border-radius:var(--rxl) var(--rxl) 0 0}
 .pbadge{position:absolute;top:-12px;left:50%;transform:translateX(-50%);padding:4px 14px;background:var(--grad);border-radius:var(--rfl);font-size:.7rem;font-weight:700;color:#fff;white-space:nowrap}
 .pplan{font-size:.72rem;font-weight:700;color:var(--purple);text-transform:uppercase;letter-spacing:.07em;margin-bottom:10px}
-.pname{font-size:1.3rem;font-weight:800;color:var(--t1);margin-bottom:6px;font-family:var(--fd)}
+.pname{font-size:1.3rem;font-weight:800;color:var(--t1);margin-bottom:6px;font-family:'Inter',sans-serif}
 .pdesc2{font-size:.85rem;color:var(--t2);margin-bottom:24px;line-height:1.6}
 .pdiv{height:1px;background:var(--bd);margin-bottom:24px}
 .pfeats{display:flex;flex-direction:column;gap:10px;margin-bottom:28px}
@@ -356,6 +356,13 @@ body::after{content:'';position:fixed;inset:0;z-index:9999;pointer-events:none;b
 .aitem{padding:11px 12px;background:var(--card);border:1.5px solid var(--bd);border-radius:var(--rmd);cursor:pointer;transition:border-color var(--t) var(--ease),background var(--t) var(--ease);display:flex;flex-direction:column;gap:5px;user-select:none}
 .aitem:hover{border-color:var(--bdb);background:var(--cardh)}
 .aitem.on{border-color:var(--purple);background:rgba(114,46,209,.08)}
+/* Slider sub-row — appears only when item is .on */
+.aslrow{display:none;align-items:center;gap:6px;padding-top:7px;margin-top:4px;border-top:1px solid var(--bd)}
+.aitem.on .aslrow{display:flex}
+.asl{flex:1;-webkit-appearance:none;appearance:none;height:5px;border-radius:3px;outline:none;cursor:pointer;background:linear-gradient(90deg,var(--purple) var(--pct,0%),var(--elev) var(--pct,0%))}
+.asl::-webkit-slider-thumb{-webkit-appearance:none;width:15px;height:15px;border-radius:50%;background:#fff;border:2px solid var(--purple);cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.3)}
+.asl:focus-visible{outline:2px solid var(--purple);outline-offset:2px}
+.aslv{font-size:.65rem;font-weight:700;color:var(--t2);min-width:34px;text-align:right;white-space:nowrap}
 .aitem:focus-visible{outline:2px solid var(--purple);outline-offset:2px}
 .aitop{display:flex;align-items:center;gap:7px}
 .aiico{width:22px;height:22px;display:flex;align-items:center;justify-content:center;color:var(--t2);flex-shrink:0}
@@ -419,6 +426,7 @@ body::after{content:'';position:fixed;inset:0;z-index:9999;pointer-events:none;b
 *:focus-visible{outline:2px solid var(--purple);outline-offset:2px}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms !important;transition-duration:.01ms !important}}
 </style>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
 </head>
 <body>
 
@@ -450,8 +458,8 @@ body::after{content:'';position:fixed;inset:0;z-index:9999;pointer-events:none;b
   </nav>
   <div class="nr">
     <button class="ibtn" id="ttheme" aria-label="Toggle theme">
-      <svg id="isun" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
-      <svg id="imoon" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" style="display:none" aria-hidden="true"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+      <i data-lucide="sun" id="isun" style="width:16px;height:16px"></i>
+      <i data-lucide="moon" id="imoon" style="width:16px;height:16px;display:none"></i>
     </button>
     <a href="#demo" class="btn-p">Request a Demo</a>
     <button class="hbg" id="hbg" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
@@ -479,8 +487,8 @@ body::after{content:'';position:fixed;inset:0;z-index:9999;pointer-events:none;b
       <h1 class="hh1">Your Entire<br>Site Network.<br><span class="gt">One Portal.</span></h1>
       <p class="hsub">Sytnova centralizes investigator site data, streamlines task coordination, and keeps your clinical trials audit-ready — purpose-built for CROs managing 150+ sites.</p>
       <div class="hctas">
-        <a href="#demo" class="btn-p"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6l6 6-6 6"/></svg>Request a Demo</a>
-        <a href="#feat" class="btn-g"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>See Features</a>
+        <a href="#demo" class="btn-p"><i data-lucide="chevron-right" style="width:16px;height:16px"></i>Request a Demo</a>
+        <a href="#feat" class="btn-g"><i data-lucide="play-circle" style="width:16px;height:16px"></i>See Features</a>
       </div>
       <div class="htrust">
         <span class="htl">Covers</span>
@@ -532,15 +540,15 @@ body::after{content:'';position:fixed;inset:0;z-index:9999;pointer-events:none;b
 <!-- TRUST BAR -->
 <section id="trust" aria-label="Trust indicators">
 <div class="con"><div class="ti2" role="list">
-  <div class="titem rv" role="listitem"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>CDSCO Registered CRO</div>
+  <div class="titem rv" role="listitem"><i data-lucide="shield-check" style="width:18px;height:18px"></i>CDSCO Registered CRO</div>
   <div class="tdiv" aria-hidden="true"></div>
-  <div class="titem rv" role="listitem" style="transition-delay:.05s"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>ICMR INTENT Certified</div>
+  <div class="titem rv" role="listitem" style="transition-delay:.05s"><i data-lucide="check-square" style="width:18px;height:18px"></i>ICMR INTENT Certified</div>
   <div class="tdiv" aria-hidden="true"></div>
-  <div class="titem rv" role="listitem" style="transition-delay:.1s"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>GCP-Compliant Audit Trail</div>
+  <div class="titem rv" role="listitem" style="transition-delay:.1s"><i data-lucide="lock" style="width:18px;height:18px"></i>GCP-Compliant Audit Trail</div>
   <div class="tdiv" aria-hidden="true"></div>
-  <div class="titem rv" role="listitem" style="transition-delay:.15s"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>Pan-India Site Network</div>
+  <div class="titem rv" role="listitem" style="transition-delay:.15s"><i data-lucide="globe" style="width:18px;height:18px"></i>Pan-India Site Network</div>
   <div class="tdiv" aria-hidden="true"></div>
-  <div class="titem rv" role="listitem" style="transition-delay:.2s"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>800+ Primary Investigators</div>
+  <div class="titem rv" role="listitem" style="transition-delay:.2s"><i data-lucide="users" style="width:18px;height:18px"></i>800+ Primary Investigators</div>
 </div></div>
 </section>
 
@@ -555,17 +563,17 @@ body::after{content:'';position:fixed;inset:0;z-index:9999;pointer-events:none;b
   </div>
   <div class="pgrid">
     <div class="pcard rv" style="transition-delay:.05s">
-      <div class="pico" aria-hidden="true"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div>
+      <div class="pico" aria-hidden="true"><i data-lucide="file-text" style="width:22px;height:22px"></i></div>
       <h3 class="ptit">Scattered Site Information</h3>
       <p class="pdesc">Site data lives across email threads, Excel sheets, and shared drives — with no single source of truth, version control, or reliable access for the whole team.</p>
     </div>
     <div class="pcard rv" style="transition-delay:.1s">
-      <div class="pico" aria-hidden="true"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></div>
+      <div class="pico" aria-hidden="true"><i data-lucide="alert-circle" style="width:22px;height:22px"></i></div>
       <h3 class="ptit">Zero Visibility on Progress</h3>
       <p class="pdesc">No way to know which sites are complete, who owns which task, what's overdue, or which site is about to fail a regulatory inspection — until it's too late.</p>
     </div>
     <div class="pcard rv" style="transition-delay:.15s">
-      <div class="pico" aria-hidden="true"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></div>
+      <div class="pico" aria-hidden="true"><i data-lucide="alert-triangle" style="width:22px;height:22px"></i></div>
       <h3 class="ptit">Compliance Risk at Scale</h3>
       <p class="pdesc">Missed IRB renewal deadlines, no audit trail, and version chaos across documents put your CDSCO compliance in jeopardy every cycle.</p>
     </div>
@@ -583,23 +591,23 @@ body::after{content:'';position:fixed;inset:0;z-index:9999;pointer-events:none;b
   </div>
   <div class="cgrid">
     <div class="ccol cold rvl">
-      <div class="chead"><div class="chico o" aria-hidden="true">📋</div><div><div class="chtit">Without Sytnova</div><div class="chsub">The manual, fragmented approach</div></div></div>
+      <div class="chead"><div class="chico o" aria-hidden="true"><i data-lucide="clipboard" style="width:18px;height:18px;color:var(--t2)"></i></div><div><div class="chtit">Without Sytnova</div><div class="chsub">The manual, fragmented approach</div></div></div>
       <ul class="citems">
-        <li class="ci2 bd"><span class="cii" aria-hidden="true"><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></span>Site data scattered across Excel, email, and drives</li>
-        <li class="ci2 bd"><span class="cii" aria-hidden="true"><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></span>Manual IRB certificate tracking with no reminders</li>
-        <li class="ci2 bd"><span class="cii" aria-hidden="true"><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></span>Task coordination via WhatsApp and email chains</li>
-        <li class="ci2 bd"><span class="cii" aria-hidden="true"><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></span>No audit trail — regulatory inspection = panic</li>
-        <li class="ci2 bd"><span class="cii" aria-hidden="true"><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></span>Everyone sees everything — no access control</li>
+        <li class="ci2 bd"><span class="cii" aria-hidden="true"><i data-lucide="x" style="width:14px;height:14px"></i></span>Site data scattered across Excel, email, and drives</li>
+        <li class="ci2 bd"><span class="cii" aria-hidden="true"><i data-lucide="x" style="width:14px;height:14px"></i></span>Manual IRB certificate tracking with no reminders</li>
+        <li class="ci2 bd"><span class="cii" aria-hidden="true"><i data-lucide="x" style="width:14px;height:14px"></i></span>Task coordination via WhatsApp and email chains</li>
+        <li class="ci2 bd"><span class="cii" aria-hidden="true"><i data-lucide="x" style="width:14px;height:14px"></i></span>No audit trail — regulatory inspection = panic</li>
+        <li class="ci2 bd"><span class="cii" aria-hidden="true"><i data-lucide="x" style="width:14px;height:14px"></i></span>Everyone sees everything — no access control</li>
       </ul>
     </div>
     <div class="ccol cnew rvr">
-      <div class="chead"><div class="chico n" aria-hidden="true"><svg width="18" height="18" fill="none" stroke="white" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div><div><div class="chtit">With Sytnova</div><div class="chsub">The intelligent, unified approach</div></div></div>
+      <div class="chead"><div class="chico n" aria-hidden="true"><i data-lucide="users" style="width:18px;height:18px"></i></div><div><div class="chtit">With Sytnova</div><div class="chsub">The intelligent, unified approach</div></div></div>
       <ul class="citems">
-        <li class="ci2 gd"><span class="cii" aria-hidden="true"><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Centralized site repository with 6 data modules</li>
-        <li class="ci2 gd"><span class="cii" aria-hidden="true"><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Automated IRB alerts at 90, 30 &amp; 7 days</li>
-        <li class="ci2 gd"><span class="cii" aria-hidden="true"><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Structured task workflows with approval flows</li>
-        <li class="ci2 gd"><span class="cii" aria-hidden="true"><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Immutable audit log — inspection-ready always</li>
-        <li class="ci2 gd"><span class="cii" aria-hidden="true"><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>4-tier RBAC — right access for every role</li>
+        <li class="ci2 gd"><span class="cii" aria-hidden="true"><i data-lucide="check" style="width:14px;height:14px"></i></span>Centralized site repository with 6 data modules</li>
+        <li class="ci2 gd"><span class="cii" aria-hidden="true"><i data-lucide="check" style="width:14px;height:14px"></i></span>Automated IRB alerts at 90, 30 &amp; 7 days</li>
+        <li class="ci2 gd"><span class="cii" aria-hidden="true"><i data-lucide="check" style="width:14px;height:14px"></i></span>Structured task workflows with approval flows</li>
+        <li class="ci2 gd"><span class="cii" aria-hidden="true"><i data-lucide="check" style="width:14px;height:14px"></i></span>Immutable audit log — inspection-ready always</li>
+        <li class="ci2 gd"><span class="cii" aria-hidden="true"><i data-lucide="check" style="width:14px;height:14px"></i></span>4-tier RBAC — right access for every role</li>
       </ul>
     </div>
   </div>
@@ -616,12 +624,12 @@ body::after{content:'';position:fixed;inset:0;z-index:9999;pointer-events:none;b
     <p class="ssub" style="margin:14px auto 0;text-align:center">Six intelligent modules covering every dimension of investigator site management.</p>
   </div>
   <div class="fgrid">
-    <div class="fc rv" style="transition-delay:.05s"><span class="fnum" aria-hidden="true">01</span><div class="fico" aria-hidden="true"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div><h3 class="ftit">Site Management</h3><p class="fdesc">Complete site profiles with 6 modules — Facility, IRB/EC, Laboratory, Staff, IP Storage, and Notes. Real-time completion tracking per site.</p><div class="ftags"><span class="ftag">Facility Details</span><span class="ftag">IRB / EC</span><span class="ftag">Lab Info</span><span class="ftag">IP Storage</span></div></div>
-    <div class="fc rv" style="transition-delay:.1s"><span class="fnum" aria-hidden="true">02</span><div class="fico" aria-hidden="true"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div><h3 class="ftit">Task &amp; Approval Workflows</h3><p class="fdesc">Full task lifecycle: Create → Assign → Review → Approve or Reject. Priority levels, due dates, reassignment, and rejection reason tracking built in.</p><div class="ftags"><span class="ftag">Task Lifecycle</span><span class="ftag">Approvals</span><span class="ftag">Reassignment</span></div></div>
-    <div class="fc rv" style="transition-delay:.15s"><span class="fnum" aria-hidden="true">03</span><div class="fico" aria-hidden="true"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg></div><h3 class="ftit">Role-Based Dashboards</h3><p class="fdesc">Tailored views for every role. Admins see network health. SNLs see team load. Feasibility teams see their workload. Viewers get read-only summaries.</p><div class="ftags"><span class="ftag">Admin View</span><span class="ftag">SNL View</span><span class="ftag">Team View</span></div></div>
-    <div class="fc rv" style="transition-delay:.2s"><span class="fnum" aria-hidden="true">04</span><div class="fico" aria-hidden="true"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg></div><h3 class="ftit">Smart Notifications</h3><p class="fdesc">IRB expiry alerts at 90/30/7 days before deadline. Overdue task reminders. Status change alerts via email and in-app bell icon — never miss a critical event.</p><div class="ftags"><span class="ftag">IRB Alerts</span><span class="ftag">Overdue Reminders</span><span class="ftag">Email + In-App</span></div></div>
-    <div class="fc rv" style="transition-delay:.25s"><span class="fnum" aria-hidden="true">05</span><div class="fico" aria-hidden="true"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div><h3 class="ftit">Audit Trail &amp; Compliance</h3><p class="fdesc">Every change logged with before/after values, timestamps, user identity, and reason. Immutable logs with CSV/Excel export. Inspection-ready always.</p><div class="ftags"><span class="ftag">Immutable Logs</span><span class="ftag">CSV Export</span><span class="ftag">GCP Aligned</span></div></div>
-    <div class="fc rv" style="transition-delay:.3s"><span class="fnum" aria-hidden="true">06</span><div class="fico" aria-hidden="true"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div><h3 class="ftit">Access Control</h3><p class="fdesc">Four-tier role system — Admin, Site Network Lead, Feasibility Team, and Viewer — with granular module-level permissions. Right access for every person.</p><div class="ftags"><span class="ftag">4 Role Tiers</span><span class="ftag">Module Permissions</span><span class="ftag">Secure Login</span></div></div>
+    <div class="fc rv" style="transition-delay:.05s"><span class="fnum" aria-hidden="true">01</span><div class="fico" aria-hidden="true"><i data-lucide="alert-triangle" style="width:22px;height:22px"></i></div><h3 class="ftit">Site Management</h3><p class="fdesc">Complete site profiles with 6 modules — Facility, IRB/EC, Laboratory, Staff, IP Storage, and Notes. Real-time completion tracking per site.</p><div class="ftags"><span class="ftag">Facility Details</span><span class="ftag">IRB / EC</span><span class="ftag">Lab Info</span><span class="ftag">IP Storage</span></div></div>
+    <div class="fc rv" style="transition-delay:.1s"><span class="fnum" aria-hidden="true">02</span><div class="fico" aria-hidden="true"><i data-lucide="alert-triangle" style="width:22px;height:22px"></i></div><h3 class="ftit">Task &amp; Approval Workflows</h3><p class="fdesc">Full task lifecycle: Create → Assign → Review → Approve or Reject. Priority levels, due dates, reassignment, and rejection reason tracking built in.</p><div class="ftags"><span class="ftag">Task Lifecycle</span><span class="ftag">Approvals</span><span class="ftag">Reassignment</span></div></div>
+    <div class="fc rv" style="transition-delay:.15s"><span class="fnum" aria-hidden="true">03</span><div class="fico" aria-hidden="true"><i data-lucide="alert-triangle" style="width:22px;height:22px"></i></div><h3 class="ftit">Role-Based Dashboards</h3><p class="fdesc">Tailored views for every role. Admins see network health. SNLs see team load. Feasibility teams see their workload. Viewers get read-only summaries.</p><div class="ftags"><span class="ftag">Admin View</span><span class="ftag">SNL View</span><span class="ftag">Team View</span></div></div>
+    <div class="fc rv" style="transition-delay:.2s"><span class="fnum" aria-hidden="true">04</span><div class="fico" aria-hidden="true"><i data-lucide="alert-triangle" style="width:22px;height:22px"></i></div><h3 class="ftit">Smart Notifications</h3><p class="fdesc">IRB expiry alerts at 90/30/7 days before deadline. Overdue task reminders. Status change alerts via email and in-app bell icon — never miss a critical event.</p><div class="ftags"><span class="ftag">IRB Alerts</span><span class="ftag">Overdue Reminders</span><span class="ftag">Email + In-App</span></div></div>
+    <div class="fc rv" style="transition-delay:.25s"><span class="fnum" aria-hidden="true">05</span><div class="fico" aria-hidden="true"><i data-lucide="alert-triangle" style="width:22px;height:22px"></i></div><h3 class="ftit">Audit Trail &amp; Compliance</h3><p class="fdesc">Every change logged with before/after values, timestamps, user identity, and reason. Immutable logs with CSV/Excel export. Inspection-ready always.</p><div class="ftags"><span class="ftag">Immutable Logs</span><span class="ftag">CSV Export</span><span class="ftag">GCP Aligned</span></div></div>
+    <div class="fc rv" style="transition-delay:.3s"><span class="fnum" aria-hidden="true">06</span><div class="fico" aria-hidden="true"><i data-lucide="alert-triangle" style="width:22px;height:22px"></i></div><h3 class="ftit">Access Control</h3><p class="fdesc">Four-tier role system — Admin, Site Network Lead, Feasibility Team, and Viewer — with granular module-level permissions. Right access for every person.</p><div class="ftags"><span class="ftag">4 Role Tiers</span><span class="ftag">Module Permissions</span><span class="ftag">Secure Login</span></div></div>
   </div>
 </div>
 </section>
@@ -642,45 +650,287 @@ body::after{content:'';position:fixed;inset:0;z-index:9999;pointer-events:none;b
 </div>
 </section>
 
-<!-- INDIA -->
-<section id="india" aria-labelledby="indiah">
+<!-- INDIA — Animated illustration panel -->
+<section id="india">
 <div class="iorb" aria-hidden="true"></div>
+<style>
+/* ── India Section Layout ── */
+#india{padding:110px 0;position:relative;overflow:hidden}
+.iorb{position:absolute;width:500px;height:500px;border-radius:50%;filter:blur(100px);pointer-events:none;z-index:0;background:radial-gradient(circle,rgba(235,47,150,.2) 0%,transparent 70%);top:50%;right:-100px;transform:translateY(-50%)}
+.iin{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+.ipts{display:flex;flex-direction:column;gap:10px;margin-top:32px}
+
+/* Point buttons */
+.ipt{display:flex;align-items:center;gap:14px;padding:14px 18px;background:var(--card);border:1.5px solid var(--bd);border-radius:14px;transition:border-color .25s,transform .25s,background .25s;cursor:pointer;text-align:left}
+.ipt:hover{border-color:var(--bdb);transform:translateX(4px)}
+.ipt.active{border-color:#722ED1;background:rgba(114,46,209,.07);transform:translateX(4px)}
+.ipt.active .iptco{background:linear-gradient(135deg,#EB2F96,#722ED1);border-color:transparent}.ipt.active .iptco i,.ipt.active .iptco [data-lucide],.ipt.active .iptco svg{color:#fff!important;stroke:#fff!important}
+.iptco{width:38px;height:38px;border-radius:9px;flex-shrink:0;background:var(--elev);border:1px solid var(--bdb);display:flex;align-items:center;justify-content:center;transition:background .25s,border-color .25s}
+.iptco i{color:#722ED1;transition:color .25s}
+.iptxt .iptt{font-size:.88rem;font-weight:700;color:var(--t1);line-height:1.2}
+.iptxt .iptd{font-size:.75rem;color:var(--t2);margin-top:2px;line-height:1.45}
+
+/* Right panel */
+.india-panel{position:sticky;top:100px}
+.india-graphic{
+  background:var(--card);border:1px solid var(--bdb);border-radius:28px;
+  overflow:hidden;height:420px;position:relative;
+  box-shadow:0 40px 80px rgba(0,0,0,.3),0 0 0 1px var(--bd);
+}
+/* subtle top gradient stripe */
+.india-graphic::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,#EB2F96,#722ED1);z-index:5}
+
+/* Animated slides */
+.ig-slide{
+  position:absolute;inset:0;
+  opacity:0;transform:translateY(18px) scale(.98);
+  transition:opacity .5s cubic-bezier(.4,0,.2,1),transform .5s cubic-bezier(.4,0,.2,1);
+  pointer-events:none;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  padding:28px 24px;
+  overflow:hidden;
+}
+.ig-slide.active{opacity:1;transform:none;pointer-events:all}
+
+/* Grid BG inside panel (matches hero) */
+.ig-grid{
+  position:absolute;inset:0;z-index:0;pointer-events:none;
+  background-image:linear-gradient(var(--bd) 1px,transparent 1px),linear-gradient(90deg,var(--bd) 1px,transparent 1px);
+  background-size:40px 40px;
+  -webkit-mask-image:radial-gradient(ellipse 80% 80% at 50% 50%,black 30%,transparent 80%);
+  mask-image:radial-gradient(ellipse 80% 80% at 50% 50%,black 30%,transparent 80%);
+}
+/* Orbs inside panel */
+.ig-orb1{position:absolute;width:260px;height:260px;border-radius:50%;filter:blur(60px);pointer-events:none;z-index:0}
+.ig-orb2{position:absolute;width:200px;height:200px;border-radius:50%;filter:blur(50px);pointer-events:none;z-index:0}
+.ig-slide.active .ig-orb1{animation:igo1 8s ease-in-out infinite}
+.ig-slide.active .ig-orb2{animation:igo2 10s ease-in-out 1s infinite}
+@keyframes igo1{0%,100%{transform:translate(0,0)}40%{transform:translate(20px,-15px)}70%{transform:translate(-15px,10px)}}
+@keyframes igo2{0%,100%{transform:translate(0,0)}40%{transform:translate(-18px,12px)}70%{transform:translate(14px,-8px)}}
+
+.ig-content{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;width:100%}
+
+/* Central icon hub */
+.ig-hub{
+  width:72px;height:72px;border-radius:20px;
+  background:linear-gradient(135deg,#EB2F96,#722ED1);
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 12px 40px rgba(235,47,150,.35),0 0 0 8px rgba(235,47,150,.08),0 0 0 16px rgba(235,47,150,.04);
+  margin-bottom:20px;
+  animation:hubpulse 3s ease-in-out infinite;
+  flex-shrink:0;
+}
+@keyframes hubpulse{0%,100%{box-shadow:0 12px 40px rgba(235,47,150,.35),0 0 0 8px rgba(235,47,150,.08),0 0 0 16px rgba(235,47,150,.04)}50%{box-shadow:0 16px 50px rgba(235,47,150,.5),0 0 0 12px rgba(235,47,150,.12),0 0 0 24px rgba(235,47,150,.05)}}
+
+.ig-title{font-size:1rem;font-weight:800;color:var(--t1);text-align:center;margin-bottom:6px;line-height:1.25}
+.ig-desc{font-size:.8rem;color:var(--t2);text-align:center;line-height:1.6;max-width:260px;margin-bottom:18px}
+
+/* ── SLIDE 0: Regulatory — floating badge chips ── */
+#ig-0 .ig-orb1{background:radial-gradient(circle,rgba(114,46,209,.25),transparent 70%);top:-60px;left:-40px}
+#ig-0 .ig-orb2{background:radial-gradient(circle,rgba(235,47,150,.18),transparent 70%);bottom:-50px;right:-30px}
+.reg-float{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.reg-chip{
+  display:flex;align-items:center;gap:7px;
+  padding:9px 16px;border-radius:12px;
+  background:var(--elev);border:1px solid var(--bdb);
+  font-size:.78rem;font-weight:700;color:var(--t1);
+  animation:floatup 3s ease-in-out infinite;
+  box-shadow:0 4px 16px rgba(0,0,0,.15);
+}
+.reg-chip:nth-child(2){animation-delay:.8s}
+.reg-chip:nth-child(3){animation-delay:1.6s}
+.reg-chip i{color:#722ED1}
+@keyframes floatup{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+
+/* ── SLIDE 1: Geo-Mapping — animated map pins ── */
+#ig-1 .ig-orb1{background:radial-gradient(circle,rgba(235,47,150,.2),transparent 70%);top:-50px;right:-40px}
+#ig-1 .ig-orb2{background:radial-gradient(circle,rgba(114,46,209,.18),transparent 70%);bottom:-60px;left:-30px}
+.geo-map{position:relative;width:200px;height:160px;margin:0 auto}
+/* India outline - simplified SVG shape */
+.geo-map svg{position:absolute;inset:0;width:100%;height:100%}
+.map-pin{position:absolute;display:flex;flex-direction:column;align-items:center;animation:pinbounce 2s ease-in-out infinite}
+.map-pin:nth-child(2){animation-delay:.3s}
+.map-pin:nth-child(3){animation-delay:.6s}
+.map-pin:nth-child(4){animation-delay:.9s}
+.map-pin:nth-child(5){animation-delay:1.2s}
+.map-pin-dot{width:10px;height:10px;border-radius:50%;background:linear-gradient(135deg,#EB2F96,#722ED1);box-shadow:0 0 0 3px rgba(235,47,150,.2),0 0 0 6px rgba(235,47,150,.08)}
+.map-pin-label{font-size:.58rem;font-weight:700;color:var(--t1);white-space:nowrap;margin-top:3px;padding:2px 6px;background:var(--elev);border:1px solid var(--bdb);border-radius:4px}
+@keyframes pinbounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+/* Pin positions for 5 regions */
+.pin-north{top:10%;left:40%}
+.pin-south{bottom:12%;left:35%}
+.pin-east{top:40%;right:8%}
+.pin-west{top:38%;left:4%}
+.pin-central{top:45%;left:38%}
+
+/* ── SLIDE 2: Site Types — animated cards ── */
+#ig-2 .ig-orb1{background:radial-gradient(circle,rgba(16,185,129,.18),transparent 70%);top:-60px;left:-40px}
+#ig-2 .ig-orb2{background:radial-gradient(circle,rgba(114,46,209,.18),transparent 70%);bottom:-50px;right:-30px}
+.site-cards{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.site-card-anim{
+  padding:12px 16px;border-radius:14px;display:flex;flex-direction:column;align-items:center;gap:7px;
+  min-width:82px;font-size:.75rem;font-weight:700;
+  box-shadow:0 6px 20px rgba(0,0,0,.15);
+  animation:cardFloat 3s ease-in-out infinite;
+}
+.site-card-anim:nth-child(2){animation-delay:1s}
+.site-card-anim:nth-child(3){animation-delay:2s}
+@keyframes cardFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.sc-gov{background:rgba(235,47,150,.1);border:1.5px solid rgba(235,47,150,.25);color:#EB2F96}
+.sc-pvt{background:rgba(114,46,209,.1);border:1.5px solid rgba(114,46,209,.3);color:#722ED1}
+.sc-tst{background:rgba(16,185,129,.1);border:1.5px solid rgba(16,185,129,.25);color:#10B981}
+
+/* ── SLIDE 3: Phone/Address — animated form UI ── */
+#ig-3 .ig-orb1{background:radial-gradient(circle,rgba(235,47,150,.2),transparent 70%);top:-50px;right:-40px}
+#ig-3 .ig-orb2{background:radial-gradient(circle,rgba(114,46,209,.2),transparent 70%);bottom:-60px;left:-30px}
+.phone-ui{background:var(--elev);border:1px solid var(--bdb);border-radius:14px;padding:14px 16px;width:100%;max-width:240px;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+.ph-row{display:flex;align-items:center;gap:8px;margin-bottom:10px}
+.ph-flag{font-size:1rem}
+.ph-code{padding:4px 8px;background:rgba(114,46,209,.12);border-radius:6px;font-size:.75rem;font-weight:700;color:#722ED1}
+.ph-num{font-size:.78rem;color:var(--t2);letter-spacing:.04em}
+.ph-valid{display:flex;align-items:center;gap:5px;font-size:.7rem;color:#10B981;font-weight:600;margin-bottom:10px}
+.ph-divider{height:1px;background:var(--bd);margin-bottom:10px}
+.ph-pin-row{display:flex;align-items:center;gap:8px}
+.ph-pin-label{font-size:.68rem;color:var(--t3);font-weight:600;text-transform:uppercase;letter-spacing:.05em}
+.ph-pin-val{font-size:.78rem;font-weight:700;color:var(--t1);letter-spacing:.06em}
+.ph-pin-ok{margin-left:auto;display:flex;align-items:center;gap:3px;font-size:.68rem;font-weight:600;color:#10B981}
+/* typing animation on phone number */
+.ph-cursor{display:inline-block;width:2px;height:12px;background:#722ED1;animation:blink .8s step-end infinite;vertical-align:middle;margin-left:1px;border-radius:1px}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:0}}
+
+@media(max-width:1024px){.iin{grid-template-columns:1fr;gap:40px}.india-panel{position:static}}
+</style>
+
 <div class="con"><div class="iin">
+
+  <!-- LEFT: points -->
   <div class="rvl">
     <div class="chip" style="margin-bottom:20px"><span class="cd"></span>India-First Design</div>
-    <h2 class="stit" id="indiah">Designed for India's clinical research <span class="gt">ecosystem.</span></h2>
-    <p class="ssub">While global CTMS tools are built for Western markets, Sytnova is engineered from the ground up for how India's sites, regulators, and CROs actually work.</p>
-    <div class="ipts">
-      <div class="ipt rv" style="transition-delay:.05s"><div class="iptco" aria-hidden="true"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><div><div class="iptt">CDSCO &amp; ICMR Regulatory Alignment</div><div class="iptd">IRB workflows, ethics committee tracking, and audit trail designed for Indian regulatory inspection requirements.</div></div></div>
-      <div class="ipt rv" style="transition-delay:.1s"><div class="iptco" aria-hidden="true"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div><div><div class="iptt">5-Region Geo-Mapping</div><div class="iptd">South, North, East, West, and Central India regions with state and PIN code validation native to every form.</div></div></div>
-      <div class="ipt rv" style="transition-delay:.15s"><div class="iptco" aria-hidden="true"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div><div><div class="iptt">Government / Private / Trust Classification</div><div class="iptd">Site type classification matching India's hospital system — Government, Private, and Trust institutions.</div></div></div>
-      <div class="ipt rv" style="transition-delay:.2s"><div class="iptco" aria-hidden="true"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.08 6.08l1.89-1.89a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div><div><div class="iptt">Indian Phone &amp; Address Validation</div><div class="iptd">10-digit mobile validation, +91 country code defaults, and city/state dropdowns pre-loaded for India.</div></div></div>
+    <h2 class="stit">Designed for India&#39;s clinical research <span class="gt">ecosystem.</span></h2>
+    <p class="ssub">While global CTMS tools are built for Western markets, Sytnova is engineered from the ground up for how India&#39;s sites, regulators, and CROs actually work.</p>
+    <div class="ipts" id="ipts">
+
+      <div class="ipt active" data-slide="0" role="button" tabindex="0" aria-pressed="true">
+        <div class="iptco"><i data-lucide="shield-check" style="width:18px;height:18px"></i></div>
+        <div class="iptxt">
+          <div class="iptt">CDSCO &amp; ICMR Regulatory Alignment</div>
+          <div class="iptd">IRB workflows and audit trail built for Indian regulatory inspections.</div>
+        </div>
+      </div>
+
+      <div class="ipt" data-slide="1" role="button" tabindex="0" aria-pressed="false">
+        <div class="iptco"><i data-lucide="map-pin" style="width:18px;height:18px"></i></div>
+        <div class="iptxt">
+          <div class="iptt">5-Region Geo-Mapping</div>
+          <div class="iptd">North, South, East, West, Central regions with PIN code validation.</div>
+        </div>
+      </div>
+
+      <div class="ipt" data-slide="2" role="button" tabindex="0" aria-pressed="false">
+        <div class="iptco"><i data-lucide="building-2" style="width:18px;height:18px"></i></div>
+        <div class="iptxt">
+          <div class="iptt">Government / Private / Trust Classification</div>
+          <div class="iptd">India&#39;s three hospital ownership types natively supported.</div>
+        </div>
+      </div>
+
+      <div class="ipt" data-slide="3" role="button" tabindex="0" aria-pressed="false">
+        <div class="iptco"><i data-lucide="smartphone" style="width:18px;height:18px"></i></div>
+        <div class="iptxt">
+          <div class="iptt">Indian Phone &amp; Address Validation</div>
+          <div class="iptd">+91 defaults, 10-digit mobile, 6-digit PIN code validation built-in.</div>
+        </div>
+      </div>
+
     </div>
   </div>
-  <div class="ir rvr" aria-hidden="true">
-    <svg viewBox="0 0 300 340" width="280" height="320" fill="none" xmlns="http://www.w3.org/2000/svg" style="filter:drop-shadow(0 20px 50px rgba(114,46,209,.2))">
-      <path d="M95 30L80 45L70 60L65 80L70 100L60 115L55 135L60 155L55 175L60 195L70 215L85 235L100 255L115 270L130 280L145 285L155 280L165 265L175 245L185 225L190 205L195 185L200 165L205 145L210 125L205 105L200 85L195 65L185 50L170 38L155 30L140 28L120 30Z" fill="var(--elev)" stroke="var(--bdb)" stroke-width="1.5"/>
-      <path d="M205 105L215 95L225 90L235 95L240 110L235 125L225 130L215 125L210 115Z" fill="var(--elev)" stroke="var(--bdb)" stroke-width="1.5"/>
-      <circle cx="145" cy="75" r="5" fill="url(#ig1)"/><circle cx="145" cy="75" r="10" fill="url(#ig1)" opacity=".2"/>
-      <text x="157" y="79" fill="var(--t2)" font-size="9" font-family="Inter" font-weight="600">North</text>
-      <circle cx="145" cy="255" r="5" fill="url(#ig1)"/><circle cx="145" cy="255" r="10" fill="url(#ig1)" opacity=".2"/>
-      <text x="157" y="259" fill="var(--t2)" font-size="9" font-family="Inter" font-weight="600">South</text>
-      <circle cx="188" cy="165" r="5" fill="url(#ig1)"/><circle cx="188" cy="165" r="10" fill="url(#ig1)" opacity=".2"/>
-      <text x="200" y="169" fill="var(--t2)" font-size="9" font-family="Inter" font-weight="600">East</text>
-      <circle cx="72" cy="155" r="5" fill="url(#ig1)"/><circle cx="72" cy="155" r="10" fill="url(#ig1)" opacity=".2"/>
-      <text x="22" y="159" fill="var(--t2)" font-size="9" font-family="Inter" font-weight="600">West</text>
-      <circle cx="138" cy="165" r="5" fill="url(#ig1)"/><circle cx="138" cy="165" r="10" fill="url(#ig1)" opacity=".2"/>
-      <text x="148" y="157" fill="var(--t2)" font-size="9" font-family="Inter" font-weight="600">Central</text>
-      <line x1="145" y1="80" x2="138" y2="156" stroke="url(#il1)" stroke-width="1" opacity=".4" stroke-dasharray="4 3"/>
-      <line x1="145" y1="250" x2="138" y2="174" stroke="url(#il1)" stroke-width="1" opacity=".4" stroke-dasharray="4 3"/>
-      <line x1="183" y1="165" x2="147" y2="165" stroke="url(#il1)" stroke-width="1" opacity=".4" stroke-dasharray="4 3"/>
-      <line x1="77" y1="155" x2="129" y2="163" stroke="url(#il1)" stroke-width="1" opacity=".4" stroke-dasharray="4 3"/>
-      <defs>
-        <radialGradient id="ig1"><stop stop-color="#EB2F96"/><stop offset="1" stop-color="#722ED1"/></radialGradient>
-        <linearGradient id="il1" x1="0%" y1="0%" x2="100%" y2="0%"><stop stop-color="#EB2F96"/><stop offset="1" stop-color="#722ED1"/></linearGradient>
-      </defs>
-    </svg>
+
+  <!-- RIGHT: animated illustration panel -->
+  <div class="india-panel rvr">
+    <div class="india-graphic">
+
+      <!-- SLIDE 0: Regulatory -->
+      <div class="ig-slide active" id="ig-0">
+        <div class="ig-grid"></div>
+        <div class="ig-orb1"></div>
+        <div class="ig-orb2"></div>
+        <div class="ig-content">
+          <div class="ig-hub"><i data-lucide="shield-check" style="width:34px;height:34px;color:#fff"></i></div>
+          <div class="ig-title">CDSCO &amp; ICMR Aligned</div>
+          <div class="ig-desc">Purpose-built for Schedule Y, GCP guidelines &amp; ICMR ethics &#8212; with IRB expiry alerts and immutable audit logs always inspection-ready.</div>
+          <div class="reg-float">
+            <div class="reg-chip"><i data-lucide="file-badge" style="width:14px;height:14px"></i>CDSCO</div>
+            <div class="reg-chip"><i data-lucide="microscope" style="width:14px;height:14px"></i>ICMR</div>
+            <div class="reg-chip"><i data-lucide="clipboard-check" style="width:14px;height:14px"></i>GCP</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SLIDE 1: Geo-Mapping -->
+      <div class="ig-slide" id="ig-1">
+        <div class="ig-grid"></div>
+        <div class="ig-orb1"></div>
+        <div class="ig-orb2"></div>
+        <div class="ig-content">
+          <div class="ig-hub"><i data-lucide="map-pin" style="width:34px;height:34px;color:#fff"></i></div>
+          <div class="ig-title">5-Region India Coverage</div>
+          <div class="ig-desc">Every site mapped to one of five national regions, with state &amp; PIN validation on all address fields.</div>
+          <div class="geo-map">
+            <div class="map-pin pin-north" style="position:absolute"><div class="map-pin-dot"></div><div class="map-pin-label">North</div></div>
+            <div class="map-pin pin-south" style="position:absolute"><div class="map-pin-dot"></div><div class="map-pin-label">South</div></div>
+            <div class="map-pin pin-east" style="position:absolute"><div class="map-pin-dot"></div><div class="map-pin-label">East</div></div>
+            <div class="map-pin pin-west" style="position:absolute"><div class="map-pin-dot"></div><div class="map-pin-label">West</div></div>
+            <div class="map-pin pin-central" style="position:absolute"><div class="map-pin-dot"></div><div class="map-pin-label">Central</div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SLIDE 2: Site Types -->
+      <div class="ig-slide" id="ig-2">
+        <div class="ig-grid"></div>
+        <div class="ig-orb1"></div>
+        <div class="ig-orb2"></div>
+        <div class="ig-content">
+          <div class="ig-hub"><i data-lucide="building-2" style="width:34px;height:34px;color:#fff"></i></div>
+          <div class="ig-title">Site Type Classification</div>
+          <div class="ig-desc">Government, Private, and Trust institutions &#8212; each with their own data structure matching India&#39;s hospital system.</div>
+          <div class="site-cards">
+            <div class="site-card-anim sc-gov"><i data-lucide="landmark" style="width:22px;height:22px"></i>Government</div>
+            <div class="site-card-anim sc-pvt"><i data-lucide="building" style="width:22px;height:22px"></i>Private</div>
+            <div class="site-card-anim sc-tst"><i data-lucide="heart-handshake" style="width:22px;height:22px"></i>Trust</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SLIDE 3: Phone/Address Validation -->
+      <div class="ig-slide" id="ig-3">
+        <div class="ig-grid"></div>
+        <div class="ig-orb1"></div>
+        <div class="ig-orb2"></div>
+        <div class="ig-content">
+          <div class="ig-hub"><i data-lucide="smartphone" style="width:34px;height:34px;color:#fff"></i></div>
+          <div class="ig-title">Indian Data Validation</div>
+          <div class="ig-desc">10-digit mobile, +91 country code &amp; 6-digit PIN &#8212; validated the moment it&#39;s entered.</div>
+          <div class="phone-ui">
+            <div class="ph-row">
+              <span class="ph-flag">&#127470;&#127475;</span>
+              <span class="ph-code">+91</span>
+              <span class="ph-num">98765 43210<span class="ph-cursor"></span></span>
+            </div>
+            <div class="ph-valid"><i data-lucide="check-circle" style="width:12px;height:12px"></i>Valid 10-digit mobile number</div>
+            <div class="ph-divider"></div>
+            <div class="ph-pin-row">
+              <span class="ph-pin-label">PIN</span>
+              <span class="ph-pin-val">600 001</span>
+              <span class="ph-pin-ok"><i data-lucide="map-pin" style="width:10px;height:10px"></i>Chennai, TN</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /india-graphic -->
   </div>
+
 </div></div>
 </section>
 
@@ -694,36 +944,36 @@ body::after{content:'';position:fixed;inset:0;z-index:9999;pointer-events:none;b
   </div>
   <div class="pergrid">
     <div class="percard rv" style="transition-delay:.05s">
-      <div class="perav" style="background:linear-gradient(135deg,rgba(235,47,150,.15),rgba(114,46,209,.15))" aria-hidden="true">🏢</div>
+      <div class="perav" style="background:linear-gradient(135deg,rgba(235,47,150,.15),rgba(114,46,209,.15))" aria-hidden="true"><i data-lucide="network" style="width:26px;height:26px;color:#EB2F96"></i></div>
       <div class="perrl">Site Network Lead / Admin</div>
       <h3 class="pertit">Full Network Visibility &amp; Control</h3>
       <p class="perdesc">See network health at a glance, flag at-risk sites, monitor team workload, and manage user access across your entire investigator network.</p>
       <ul class="perks">
-        <li class="perk"><span class="pck" aria-hidden="true"><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Complete dashboard with network-wide metrics</li>
-        <li class="perk"><span class="pck" aria-hidden="true"><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Red-flag sites and approve task completions</li>
-        <li class="perk"><span class="pck" aria-hidden="true"><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Full audit trail and user management access</li>
+        <li class="perk"><span class="pck" aria-hidden="true"><i data-lucide="check" style="width:14px;height:14px;color:#10B981"></i></span>Complete dashboard with network-wide metrics</li>
+        <li class="perk"><span class="pck" aria-hidden="true"><i data-lucide="check" style="width:14px;height:14px;color:#10B981"></i></span>Red-flag sites and approve task completions</li>
+        <li class="perk"><span class="pck" aria-hidden="true"><i data-lucide="check" style="width:14px;height:14px;color:#10B981"></i></span>Full audit trail and user management access</li>
       </ul>
     </div>
     <div class="percard rv" style="transition-delay:.1s">
-      <div class="perav" style="background:linear-gradient(135deg,rgba(16,185,129,.12),rgba(5,150,105,.12))" aria-hidden="true">🔬</div>
+      <div class="perav" style="background:linear-gradient(135deg,rgba(16,185,129,.12),rgba(5,150,105,.12))" aria-hidden="true"><i data-lucide="flask-conical" style="width:26px;height:26px;color:#10B981"></i></div>
       <div class="perrl">Feasibility / Project Team</div>
       <h3 class="pertit">Focused on Your Sites &amp; Tasks</h3>
       <p class="perdesc">Manage your assigned sites, update site data, track your tasks, and collaborate with your team — without seeing data outside your scope.</p>
       <ul class="perks">
-        <li class="perk"><span class="pck" aria-hidden="true"><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>View and update assigned site profiles</li>
-        <li class="perk"><span class="pck" aria-hidden="true"><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Manage tasks and mark ready for review</li>
-        <li class="perk"><span class="pck" aria-hidden="true"><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Upload documents and add site notes</li>
+        <li class="perk"><span class="pck" aria-hidden="true"><i data-lucide="check" style="width:14px;height:14px;color:#10B981"></i></span>View and update assigned site profiles</li>
+        <li class="perk"><span class="pck" aria-hidden="true"><i data-lucide="check" style="width:14px;height:14px;color:#10B981"></i></span>Manage tasks and mark ready for review</li>
+        <li class="perk"><span class="pck" aria-hidden="true"><i data-lucide="check" style="width:14px;height:14px;color:#10B981"></i></span>Upload documents and add site notes</li>
       </ul>
     </div>
     <div class="percard rv" style="transition-delay:.15s">
-      <div class="perav" style="background:linear-gradient(135deg,rgba(245,158,11,.12),rgba(217,119,6,.12))" aria-hidden="true">👁️</div>
+      <div class="perav" style="background:linear-gradient(135deg,rgba(245,158,11,.12),rgba(217,119,6,.12))" aria-hidden="true"><i data-lucide="eye" style="width:26px;height:26px;color:#F59E0B"></i></div>
       <div class="perrl">Viewer / Stakeholder</div>
       <h3 class="pertit">Informed Without the Noise</h3>
       <p class="perdesc">Read-only access to the sites, dashboards, and data relevant to your decisions — without the risk of accidental changes.</p>
       <ul class="perks">
-        <li class="perk"><span class="pck" aria-hidden="true"><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>View assigned sites and completion status</li>
-        <li class="perk"><span class="pck" aria-hidden="true"><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Network-level analytics and TA distribution</li>
-        <li class="perk"><span class="pck" aria-hidden="true"><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Zero risk of accidental data modification</li>
+        <li class="perk"><span class="pck" aria-hidden="true"><i data-lucide="check" style="width:14px;height:14px;color:#10B981"></i></span>View assigned sites and completion status</li>
+        <li class="perk"><span class="pck" aria-hidden="true"><i data-lucide="check" style="width:14px;height:14px;color:#10B981"></i></span>Network-level analytics and TA distribution</li>
+        <li class="perk"><span class="pck" aria-hidden="true"><i data-lucide="check" style="width:14px;height:14px;color:#10B981"></i></span>Zero risk of accidental data modification</li>
       </ul>
     </div>
   </div>
@@ -751,17 +1001,17 @@ body::after{content:'';position:fixed;inset:0;z-index:9999;pointer-events:none;b
   </div>
   <div class="testgrid">
     <div class="testcard rv" style="transition-delay:.05s">
-      <div class="tstars" aria-label="5 stars"><span class="tstar">★</span><span class="tstar">★</span><span class="tstar">★</span><span class="tstar">★</span><span class="tstar">★</span></div>
+      <div class="tstars" aria-label="5 stars"><i data-lucide="star" style="width:14px;height:14px;fill:#F59E0B;color:#F59E0B"></i><i data-lucide="star" style="width:14px;height:14px;fill:#F59E0B;color:#F59E0B"></i><i data-lucide="star" style="width:14px;height:14px;fill:#F59E0B;color:#F59E0B"></i><i data-lucide="star" style="width:14px;height:14px;fill:#F59E0B;color:#F59E0B"></i><i data-lucide="star" style="width:14px;height:14px;fill:#F59E0B;color:#F59E0B"></i></div>
       <p class="tq">"Sytnova transformed how we manage our site network. What used to take days of chasing emails now happens in real time. The IRB alert system alone has saved us from two compliance near-misses."</p>
       <div class="tau"><div class="tava" aria-hidden="true">RS</div><div><div class="taname">Revathi Sankar</div><div class="tarole">Site Network Lead, Clinical Operations</div></div></div>
     </div>
     <div class="testcard rv" style="transition-delay:.1s">
-      <div class="tstars" aria-label="5 stars"><span class="tstar">★</span><span class="tstar">★</span><span class="tstar">★</span><span class="tstar">★</span><span class="tstar">★</span></div>
+      <div class="tstars" aria-label="5 stars"><i data-lucide="star" style="width:14px;height:14px;fill:#F59E0B;color:#F59E0B"></i><i data-lucide="star" style="width:14px;height:14px;fill:#F59E0B;color:#F59E0B"></i><i data-lucide="star" style="width:14px;height:14px;fill:#F59E0B;color:#F59E0B"></i><i data-lucide="star" style="width:14px;height:14px;fill:#F59E0B;color:#F59E0B"></i><i data-lucide="star" style="width:14px;height:14px;fill:#F59E0B;color:#F59E0B"></i></div>
       <p class="tq">"As a feasibility team member, I finally have a single place for all my assigned sites. The task workflow is exactly what we needed — I know what's mine, what's due, and what needs review."</p>
       <div class="tau"><div class="tava" aria-hidden="true">VP</div><div><div class="taname">Vinayaka Shahavi</div><div class="tarole">Feasibility Manager, CRO Operations</div></div></div>
     </div>
     <div class="testcard rv" style="transition-delay:.15s">
-      <div class="tstars" aria-label="5 stars"><span class="tstar">★</span><span class="tstar">★</span><span class="tstar">★</span><span class="tstar">★</span><span class="tstar">★</span></div>
+      <div class="tstars" aria-label="5 stars"><i data-lucide="star" style="width:14px;height:14px;fill:#F59E0B;color:#F59E0B"></i><i data-lucide="star" style="width:14px;height:14px;fill:#F59E0B;color:#F59E0B"></i><i data-lucide="star" style="width:14px;height:14px;fill:#F59E0B;color:#F59E0B"></i><i data-lucide="star" style="width:14px;height:14px;fill:#F59E0B;color:#F59E0B"></i><i data-lucide="star" style="width:14px;height:14px;fill:#F59E0B;color:#F59E0B"></i></div>
       <p class="tq">"During our last CDSCO inspection, we exported the complete audit log in minutes. Everything was timestamped, attributed, and immutable. The inspector was genuinely impressed."</p>
       <div class="tau"><div class="tava" aria-hidden="true">TP</div><div><div class="taname">Tharunya Palanivel</div><div class="tarole">Clinical Quality Manager</div></div></div>
     </div>
@@ -783,11 +1033,11 @@ body::after{content:'';position:fixed;inset:0;z-index:9999;pointer-events:none;b
       <p class="pdesc2">For small site networks getting started with centralized site management.</p>
       <div class="pdiv"></div>
       <ul class="pfeats">
-        <li class="pfeat"><span class="pfck" aria-hidden="true"><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Up to 25 investigator sites</li>
-        <li class="pfeat"><span class="pfck" aria-hidden="true"><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>All 6 site management modules</li>
-        <li class="pfeat"><span class="pfck" aria-hidden="true"><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Task &amp; approval workflows</li>
-        <li class="pfeat"><span class="pfck" aria-hidden="true"><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Up to 10 team members</li>
-        <li class="pfeat"><span class="pfck" aria-hidden="true"><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Audit trail &amp; CSV export</li>
+        <li class="pfeat"><span class="pfck" aria-hidden="true"><i data-lucide="check" style="width:14px;height:14px;color:#10B981"></i></span>Up to 25 investigator sites</li>
+        <li class="pfeat"><span class="pfck" aria-hidden="true"><i data-lucide="check" style="width:14px;height:14px;color:#10B981"></i></span>All 6 site management modules</li>
+        <li class="pfeat"><span class="pfck" aria-hidden="true"><i data-lucide="check" style="width:14px;height:14px;color:#10B981"></i></span>Task &amp; approval workflows</li>
+        <li class="pfeat"><span class="pfck" aria-hidden="true"><i data-lucide="check" style="width:14px;height:14px;color:#10B981"></i></span>Up to 10 team members</li>
+        <li class="pfeat"><span class="pfck" aria-hidden="true"><i data-lucide="check" style="width:14px;height:14px;color:#10B981"></i></span>Audit trail &amp; CSV export</li>
       </ul>
       <button class="pcta pctao" onclick="document.getElementById('demo').scrollIntoView({behavior:'smooth'})">Get Started</button>
     </div>
@@ -797,12 +1047,12 @@ body::after{content:'';position:fixed;inset:0;z-index:9999;pointer-events:none;b
       <p class="pdesc2">For mid-size CROs managing active multi-site clinical trial programs.</p>
       <div class="pdiv"></div>
       <ul class="pfeats">
-        <li class="pfeat"><span class="pfck" aria-hidden="true"><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Up to 100 investigator sites</li>
-        <li class="pfeat"><span class="pfck" aria-hidden="true"><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>All Essentials features</li>
-        <li class="pfeat"><span class="pfck" aria-hidden="true"><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Role-based analytics dashboards</li>
-        <li class="pfeat"><span class="pfck" aria-hidden="true"><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Unlimited team members</li>
-        <li class="pfeat"><span class="pfck" aria-hidden="true"><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>IRB expiry smart notifications</li>
-        <li class="pfeat"><span class="pfck" aria-hidden="true"><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Priority support</li>
+        <li class="pfeat"><span class="pfck" aria-hidden="true"><i data-lucide="check" style="width:14px;height:14px;color:#10B981"></i></span>Up to 100 investigator sites</li>
+        <li class="pfeat"><span class="pfck" aria-hidden="true"><i data-lucide="check" style="width:14px;height:14px;color:#10B981"></i></span>All Essentials features</li>
+        <li class="pfeat"><span class="pfck" aria-hidden="true"><i data-lucide="check" style="width:14px;height:14px;color:#10B981"></i></span>Role-based analytics dashboards</li>
+        <li class="pfeat"><span class="pfck" aria-hidden="true"><i data-lucide="check" style="width:14px;height:14px;color:#10B981"></i></span>Unlimited team members</li>
+        <li class="pfeat"><span class="pfck" aria-hidden="true"><i data-lucide="check" style="width:14px;height:14px;color:#10B981"></i></span>IRB expiry smart notifications</li>
+        <li class="pfeat"><span class="pfck" aria-hidden="true"><i data-lucide="check" style="width:14px;height:14px;color:#10B981"></i></span>Priority support</li>
       </ul>
       <button class="pcta pctag" onclick="document.getElementById('demo').scrollIntoView({behavior:'smooth'})">Request a Demo</button>
     </div>
@@ -811,12 +1061,12 @@ body::after{content:'';position:fixed;inset:0;z-index:9999;pointer-events:none;b
       <p class="pdesc2">For large pharma and CROs managing 150+ sites across India and globally.</p>
       <div class="pdiv"></div>
       <ul class="pfeats">
-        <li class="pfeat"><span class="pfck" aria-hidden="true"><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Unlimited sites</li>
-        <li class="pfeat"><span class="pfck" aria-hidden="true"><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>All Professional features</li>
-        <li class="pfeat"><span class="pfck" aria-hidden="true"><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Custom integrations &amp; API access</li>
-        <li class="pfeat"><span class="pfck" aria-hidden="true"><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Dedicated customer success manager</li>
-        <li class="pfeat"><span class="pfck" aria-hidden="true"><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>White-label options</li>
-        <li class="pfeat"><span class="pfck" aria-hidden="true"><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>SLA-backed uptime guarantee</li>
+        <li class="pfeat"><span class="pfck" aria-hidden="true"><i data-lucide="check" style="width:14px;height:14px;color:#10B981"></i></span>Unlimited sites</li>
+        <li class="pfeat"><span class="pfck" aria-hidden="true"><i data-lucide="check" style="width:14px;height:14px;color:#10B981"></i></span>All Professional features</li>
+        <li class="pfeat"><span class="pfck" aria-hidden="true"><i data-lucide="check" style="width:14px;height:14px;color:#10B981"></i></span>Custom integrations &amp; API access</li>
+        <li class="pfeat"><span class="pfck" aria-hidden="true"><i data-lucide="check" style="width:14px;height:14px;color:#10B981"></i></span>Dedicated customer success manager</li>
+        <li class="pfeat"><span class="pfck" aria-hidden="true"><i data-lucide="check" style="width:14px;height:14px;color:#10B981"></i></span>White-label options</li>
+        <li class="pfeat"><span class="pfck" aria-hidden="true"><i data-lucide="check" style="width:14px;height:14px;color:#10B981"></i></span>SLA-backed uptime guarantee</li>
       </ul>
       <button class="pcta pctao" onclick="document.getElementById('demo').scrollIntoView({behavior:'smooth'})">Talk to Sales</button>
     </div>
@@ -851,7 +1101,7 @@ body::after{content:'';position:fixed;inset:0;z-index:9999;pointer-events:none;b
       <div class="fg"><label class="flbl" for="sites">Number of Sites</label>
         <select class="fsel finp" id="sites"><option value="">Select range...</option><option>1 – 25 sites</option><option>26 – 75 sites</option><option>76 – 150 sites</option><option>150+ sites</option></select>
       </div>
-      <button type="submit" class="btn-p" style="width:100%;justify-content:center;padding:15px;font-size:.95rem">Book My Demo <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></button>
+      <button type="submit" class="btn-p" style="width:100%;justify-content:center;padding:15px;font-size:.95rem">Book My Demo <i data-lucide="arrow-right" style="width:16px;height:16px"></i></button>
       <div id="fmsg" role="alert" aria-live="polite" style="margin-top:12px;font-size:.82rem;text-align:center;display:none"></div>
     </form>
   </div>
@@ -897,174 +1147,304 @@ body::after{content:'';position:fixed;inset:0;z-index:9999;pointer-events:none;b
 </div>
 </footer>
 
-<!-- ACCESSIBILITY WIDGET -->
-<button id="abtn" aria-label="Open accessibility options" aria-expanded="false" aria-controls="apanel">
-  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="7" r="1.5" fill="currentColor" stroke="none"/><path d="M9 12c0-1.7 1.3-3 3-3s3 1.3 3 3M9 12l1.2 5M15 12l-1.2 5M8.5 11h7"/></svg>
+<!-- ACCESSIBILITY WIDGET — matches screenshot exactly -->
+<button id="abtn" aria-label="Open accessibility options" aria-expanded="false">
+  <i data-lucide="accessibility" style="width:20px;height:20px;color:#fff"></i>
 </button>
 
 <div id="apanel" role="dialog" aria-label="Accessibility options" aria-modal="true">
   <div class="ahdr">
-    <div class="ahdrl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="7" r="1.5" fill="white" stroke="none"/><path d="M9 12c0-1.7 1.3-3 3-3s3 1.3 3 3M9 12l1.2 5M15 12l-1.2 5M8.5 11h7"/></svg><span class="ahdrt">Accessibility</span></div>
+    <div class="ahdrl">
+      <i data-lucide="accessibility" style="width:15px;height:15px;color:#fff"></i>
+      <span class="ahdrt">Accessibility</span>
+    </div>
     <div class="ahdra">
-      <button class="ahbtn" id="ahide" aria-label="Hide widget"><svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"/><line x1="1" y1="1" x2="23" y2="23"/></svg></button>
-      <button class="ahbtn" id="areset" aria-label="Reset all settings"><svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg></button>
-      <div class="asep" aria-hidden="true"></div>
-      <button class="ahbtn" id="aclose" aria-label="Close panel"><svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+      <button class="ahbtn" id="ahide" aria-label="Hide widget"><i data-lucide="eye-off" style="width:12px;height:12px"></i></button>
+      <button class="ahbtn" id="areset" aria-label="Reset all"><i data-lucide="rotate-ccw" style="width:12px;height:12px"></i></button>
+      <div class="asep"></div>
+      <button class="ahbtn" id="aclose" aria-label="Close"><i data-lucide="x" style="width:12px;height:12px"></i></button>
     </div>
   </div>
   <div class="abody">
     <div class="asec">
       <div class="asect">Text</div>
       <div class="agrid">
-        <div class="aitem" id="ai-fs" role="button" tabindex="0" aria-pressed="false" aria-label="Text size">
-          <div class="aitop"><div class="aiico" aria-hidden="true"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><text y="18" font-size="16" fill="currentColor" stroke="none" font-family="sans-serif">T</text></svg></div><span class="ailbl" id="lfs">Bigger text</span></div>
-          <div class="aslw"><input type="range" class="asl" id="sl-fs" min="100" max="150" value="100" step="10" aria-label="Text size"/><span class="aslv" id="sv-fs">1x</span></div>
+        <div class="aitem" id="ai-fs" role="button" tabindex="0" aria-pressed="false">
+          <div class="aitop"><div class="aiico"><i data-lucide="type" style="width:16px;height:16px"></i></div><span class="ailbl" id="lfs">Bigger text</span></div>
+          <div class="aslrow"><input type="range" class="asl" id="sl-fs" min="100" max="150" value="100" step="5" aria-label="Text size" style="--pct:0%"><span class="aslv" id="sv-fs">1x</span></div>
         </div>
-        <div class="aitem" id="ai-lh" role="button" tabindex="0" aria-pressed="false" aria-label="Line height">
-          <div class="aitop"><div class="aiico" aria-hidden="true"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><line x1="21" y1="7" x2="3" y2="7"/><line x1="21" y1="12" x2="3" y2="12"/><line x1="21" y1="17" x2="3" y2="17"/></svg></div><span class="ailbl" id="llh">Line height</span></div>
-          <div class="aslw"><input type="range" class="asl" id="sl-lh" min="1" max="3" value="1" step="1" aria-label="Line height"/><span class="aslv" id="sv-lh">1x</span></div>
+        <div class="aitem" id="ai-lh" role="button" tabindex="0" aria-pressed="false">
+          <div class="aitop"><div class="aiico"><i data-lucide="align-justify" style="width:16px;height:16px"></i></div><span class="ailbl" id="llh">Line height</span></div>
+          <div class="aslrow"><input type="range" class="asl" id="sl-lh" min="1" max="3" value="1" step="1" aria-label="Line height" style="--pct:0%"><span class="aslv" id="sv-lh">Normal</span></div>
         </div>
-        <div class="aitem" id="ai-ta" role="button" tabindex="0" aria-pressed="false" aria-label="Align text left">
-          <div class="aitop"><div class="aiico" aria-hidden="true"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><line x1="17" y1="10" x2="3" y2="10"/><line x1="21" y1="6" x2="3" y2="6"/><line x1="21" y1="14" x2="3" y2="14"/><line x1="17" y1="18" x2="3" y2="18"/></svg></div><span class="ailbl">Text align</span></div>
+        <div class="aitem" id="ai-ta" role="button" tabindex="0" aria-pressed="false">
+          <div class="aitop"><div class="aiico"><i data-lucide="align-left" style="width:16px;height:16px"></i></div><span class="ailbl">Left align</span></div>
         </div>
-        <div class="aitem" id="ai-rf" role="button" tabindex="0" aria-pressed="false" aria-label="Readable font">
-          <div class="aitop"><div class="aiico" aria-hidden="true"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="4 7 4 4 20 4 20 7"/><line x1="9" y1="20" x2="15" y2="20"/><line x1="12" y1="4" x2="12" y2="20"/></svg></div><span class="ailbl">Readable font</span></div>
+        <div class="aitem" id="ai-rf" role="button" tabindex="0" aria-pressed="false">
+          <div class="aitop"><div class="aiico"><i data-lucide="a-large-small" style="width:16px;height:16px"></i></div><span class="ailbl">Readable font</span></div>
         </div>
       </div>
     </div>
     <div class="asec">
       <div class="asect">Visual</div>
       <div class="agrid">
-        <div class="aitem" id="ai-ct" role="button" tabindex="0" aria-pressed="false" aria-label="Contrast">
-          <div class="aitop"><div class="aiico" aria-hidden="true"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a10 10 0 0 1 0 20z" fill="currentColor"/></svg></div><span class="ailbl" id="lct">Contrast</span></div>
-          <div class="aslw"><input type="range" class="asl" id="sl-ct" min="1" max="3" value="1" step="1" aria-label="Contrast"/><span class="aslv" id="sv-ct">Normal</span></div>
+        <div class="aitem" id="ai-ct" role="button" tabindex="0" aria-pressed="false">
+          <div class="aitop"><div class="aiico"><i data-lucide="contrast" style="width:16px;height:16px"></i></div><span class="ailbl" id="lct">Contrast</span></div>
+          <div class="aslrow"><input type="range" class="asl" id="sl-ct" min="1" max="3" value="1" step="1" aria-label="Contrast level" style="--pct:0%"><span class="aslv" id="sv-ct">Normal</span></div>
         </div>
-        <div class="aitem" id="ai-gs" role="button" tabindex="0" aria-pressed="false" aria-label="Grayscale">
-          <div class="aitop"><div class="aiico" aria-hidden="true"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a10 10 0 0 1 0 20z" fill="currentColor" opacity=".5"/></svg></div><span class="ailbl">Grayscale</span></div>
+        <div class="aitem" id="ai-gs" role="button" tabindex="0" aria-pressed="false">
+          <div class="aitop"><div class="aiico"><i data-lucide="droplets" style="width:16px;height:16px"></i></div><span class="ailbl">Grayscale</span></div>
         </div>
-        <div class="aitem" id="ai-hi" role="button" tabindex="0" aria-pressed="false" aria-label="Hide images">
-          <div class="aitop"><div class="aiico" aria-hidden="true"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg></div><span class="ailbl">Hide images</span></div>
+        <div class="aitem" id="ai-hi" role="button" tabindex="0" aria-pressed="false">
+          <div class="aitop"><div class="aiico"><i data-lucide="image-off" style="width:16px;height:16px"></i></div><span class="ailbl">Hide images</span></div>
         </div>
-        <div class="aitem" id="ai-pa" role="button" tabindex="0" aria-pressed="false" aria-label="Pause animations">
-          <div class="aitop"><div class="aiico" aria-hidden="true"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg></div><span class="ailbl">Pause animations</span></div>
+        <div class="aitem" id="ai-pa" role="button" tabindex="0" aria-pressed="false">
+          <div class="aitop"><div class="aiico"><i data-lucide="pause-circle" style="width:16px;height:16px"></i></div><span class="ailbl">Pause animations</span></div>
         </div>
       </div>
     </div>
     <div class="asec">
       <div class="asect">Orientation</div>
       <div class="agrid">
-        <div class="aitem" id="ai-hl" role="button" tabindex="0" aria-pressed="false" aria-label="Highlight links">
-          <div class="aitop"><div class="aiico" aria-hidden="true"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></div><span class="ailbl">Highlight links</span></div>
+        <div class="aitem" id="ai-hl" role="button" tabindex="0" aria-pressed="false">
+          <div class="aitop"><div class="aiico"><i data-lucide="link" style="width:16px;height:16px"></i></div><span class="ailbl">Highlight links</span></div>
         </div>
-        <div class="aitem" id="ai-rm" role="button" tabindex="0" aria-pressed="false" aria-label="Reading mask">
-          <div class="aitop"><div class="aiico" aria-hidden="true"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="9" width="20" height="6" rx="1"/></svg></div><span class="ailbl">Reading mask</span></div>
+        <div class="aitem" id="ai-rm" role="button" tabindex="0" aria-pressed="false">
+          <div class="aitop"><div class="aiico"><i data-lucide="scan-line" style="width:16px;height:16px"></i></div><span class="ailbl">Reading mask</span></div>
         </div>
-        <div class="aitem" id="ai-fo" role="button" tabindex="0" aria-pressed="false" aria-label="Outline focus">
-          <div class="aitop"><div class="aiico" aria-hidden="true"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="8" stroke-dasharray="3 2"/></svg></div><span class="ailbl">Outline focus</span></div>
+        <div class="aitem" id="ai-fo" role="button" tabindex="0" aria-pressed="false">
+          <div class="aitop"><div class="aiico"><i data-lucide="focus" style="width:16px;height:16px"></i></div><span class="ailbl">Outline focus</span></div>
         </div>
-        <div class="aitem" id="ai-ps" role="button" tabindex="0" aria-pressed="false" aria-label="Page structure">
-          <div class="aitop"><div class="aiico" aria-hidden="true"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg></div><span class="ailbl">Page structure</span></div>
+        <div class="aitem" id="ai-ps" role="button" tabindex="0" aria-pressed="false">
+          <div class="aitop"><div class="aiico"><i data-lucide="layout-list" style="width:16px;height:16px"></i></div><span class="ailbl">Page structure</span></div>
         </div>
       </div>
     </div>
   </div>
-  <div class="aftr"><span>Accessibility tools</span><div class="afe"><svg width="12" height="12" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M7.167 0C10.822 0 13.837 2.737 14.278 6.272H20.507C20.921 4.263 22.699 2.752 24.831 2.752C27.27 2.752 29.247 4.729 29.247 7.167C29.247 9.606 27.27 11.583 24.831 11.583C22.7 11.583 20.921 10.073 20.507 8.063H14.278C14.113 9.388 13.586 10.599 12.8 11.597L20.401 19.199C21.621 18.239 23.159 17.664 24.832 17.664C28.79 17.664 32 20.873 32 24.831C32 28.79 28.791 31.999 24.832 31.999C21.177 31.999 18.163 29.263 17.722 25.728H11.492C11.078 27.737 9.299 29.247 7.167 29.247C4.728 29.247 2.752 27.27 2.752 24.831C2.752 22.393 4.729 20.416 7.167 20.416C9.299 20.416 11.078 21.927 11.492 23.937H17.722C17.883 22.644 18.387 21.458 19.143 20.474L11.524 12.856C10.317 13.783 8.807 14.335 7.167 14.335C3.209 14.334 0 11.125 0 7.167C0.001 3.209 3.209 0.001 7.167 0Z" fill="url(#afg)"/><defs><linearGradient id="afg" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse"><stop stop-color="#EB2F96"/><stop offset="1" stop-color="#722ED1"/></linearGradient></defs></svg><span>Sytnova</span></div></div>
+  <div class="aftr">
+    <span>Ally by</span>
+    <svg width="14" height="14" viewBox="0 0 32 32" fill="none"><path d="M7.167 0C10.822 0 13.837 2.737 14.278 6.272H20.507C20.921 4.263 22.699 2.752 24.831 2.752C27.27 2.752 29.247 4.729 29.247 7.167C29.247 9.606 27.27 11.583 24.831 11.583C22.7 11.583 20.921 10.073 20.507 8.063H14.278C14.113 9.388 13.586 10.599 12.8 11.597L20.401 19.199C21.621 18.239 23.159 17.664 24.832 17.664C28.79 17.664 32 20.873 32 24.831C32 28.79 28.791 31.999 24.832 31.999C21.177 31.999 18.163 29.263 17.722 25.728H11.492C11.078 27.737 9.299 29.247 7.167 29.247C4.728 29.247 2.752 27.27 2.752 24.831C2.752 22.393 4.729 20.416 7.167 20.416C9.299 20.416 11.078 21.927 11.492 23.937H17.722C17.883 22.644 18.387 21.458 19.143 20.474L11.524 12.856C10.317 13.783 8.807 14.335 7.167 14.335C3.209 14.334 0 11.125 0 7.167C0.001 3.209 3.209 0.001 7.167 0Z" fill="url(#afg)"/><defs><linearGradient id="afg" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse"><stop stop-color="#EB2F96"/><stop offset="1" stop-color="#722ED1"/></linearGradient></defs></svg>
+  </div>
 </div>
 
 <div id="rmask" style="display:none;position:fixed;left:0;right:0;height:60px;z-index:9988;pointer-events:none;background:rgba(114,46,209,.12);border-top:2px solid rgba(114,46,209,.4);border-bottom:2px solid rgba(114,46,209,.4)" aria-hidden="true"></div>
 
 <div id="psp" style="display:none;position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);z-index:9995;background:var(--surf);border:1px solid var(--bdb);border-radius:var(--rxl);padding:24px;width:300px;max-height:70vh;overflow-y:auto;box-shadow:0 24px 60px rgba(0,0,0,.4)" role="dialog" aria-label="Page structure" aria-modal="true">
-  <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:16px"><span style="font-weight:700;font-size:.95rem;color:var(--t1)">Page Structure</span><button onclick="closePSP()" style="background:var(--elev);border:none;width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--t2)" aria-label="Close"><svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div>
+  <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:16px"><span style="font-weight:700;font-size:.95rem;color:var(--t1)">Page Structure</span><button onclick="closePSP()" style="background:var(--elev);border:none;width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--t2)" aria-label="Close"><i data-lucide="x" style="width:12px;height:12px"></i></button></div>
   <div id="psplist"></div>
 </div>
 
 <script>
-// THEME
-const root=document.documentElement,tbtn=document.getElementById('ttheme'),isun=document.getElementById('isun'),imoon=document.getElementById('imoon');
+// ── Init Lucide ──────────────────────────────────────────────
+lucide.createIcons();
+
+// ── THEME ───────────────────────────────────────────────────
+const root=document.documentElement,tbtn=document.getElementById('ttheme');
 let dark=true;
-tbtn.addEventListener('click',()=>{dark=!dark;root.setAttribute('data-theme',dark?'dark':'light');isun.style.display=dark?'':'none';imoon.style.display=dark?'none':'';localStorage.setItem('syt-theme',dark?'dark':'light')});
-const st=localStorage.getItem('syt-theme');if(st==='light'){dark=false;root.setAttribute('data-theme','light');isun.style.display='none';imoon.style.display=''}
+function applyTheme(d){dark=d;root.setAttribute('data-theme',d?'dark':'light');const s=document.getElementById('isun'),m=document.getElementById('imoon');if(s)s.style.display=d?'':'none';if(m)m.style.display=d?'none':'';localStorage.setItem('syt-t',d?'dark':'light')}
+tbtn&&tbtn.addEventListener('click',()=>applyTheme(!dark));
+applyTheme(localStorage.getItem('syt-t')!=='light');
 
-// NAV SCROLL
+// ── NAV SCROLL ──────────────────────────────────────────────
 const nav=document.getElementById('nav');
-window.addEventListener('scroll',()=>nav.classList.toggle('sc',scrollY>40),{passive:true});
+window.addEventListener('scroll',()=>nav&&nav.classList.toggle('sc',scrollY>40),{passive:true});
 
-// MOBILE NAV
+// ── MOBILE NAV ──────────────────────────────────────────────
 const hbg=document.getElementById('hbg'),mnav=document.getElementById('mnav');let mo=false;
-function tMenu(o){mo=o;hbg.classList.toggle('op',o);mnav.classList.toggle('op',o);hbg.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':''}
-hbg.addEventListener('click',()=>tMenu(!mo));
-document.querySelectorAll('.mnav a').forEach(a=>a.addEventListener('click',()=>tMenu(false)));
+function tMenu(o){mo=o;hbg&&hbg.classList.toggle('op',o);mnav&&mnav.classList.toggle('op',o);hbg&&hbg.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':''}
+hbg&&hbg.addEventListener('click',()=>tMenu(!mo));
+mnav&&mnav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>tMenu(false)));
 
-// SCROLL REVEAL
-const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');ro.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+// ── SCROLL REVEAL ───────────────────────────────────────────
+const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');ro.unobserve(e.target)}}),{threshold:.1,rootMargin:'0px 0px -30px 0px'});
 document.querySelectorAll('.rv,.rvl,.rvr').forEach(el=>ro.observe(el));
 
-// STAT COUNTER
-const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.querySelectorAll('.stbig').forEach(el=>{const tx=el.textContent,nm=parseInt(tx.replace(/\D/g,'')),sf=tx.replace(/\d/g,'');let s=0;const step=ts=>{if(!s)s=ts;const p=Math.min((ts-s)/1800,1),ep=1-Math.pow(1-p,3);el.textContent=Math.floor(ep*nm)+sf;if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)});so.unobserve(e.target)}}),{threshold:.3});
+// ── STAT COUNTER ────────────────────────────────────────────
+const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){
+  e.target.querySelectorAll('.stbig').forEach(el=>{
+    const tx=el.textContent,nm=parseInt(tx.replace(/[^0-9]/g,'')),sf=tx.replace(/[0-9]/g,'');
+    let s=0;const fn=ts=>{if(!s)s=ts;const p=Math.min((ts-s)/1800,1),ep=1-Math.pow(1-p,3);el.textContent=Math.floor(ep*nm)+sf;if(p<1)requestAnimationFrame(fn)};requestAnimationFrame(fn);
+  });so.unobserve(e.target);
+}}),{threshold:.3});
 const ss=document.getElementById('stats');if(ss)so.observe(ss);
 
-// FORM
-document.getElementById('dform').addEventListener('submit',e=>{
+// ── INDIA INTERACTIVE ───────────────────────────────────────
+const iptBtns=document.querySelectorAll('#ipts .ipt');
+const igSlides=document.querySelectorAll('.ig-slide');
+function activateSlide(idx){
+  iptBtns.forEach((b,i)=>{
+    b.classList.toggle('active',i===idx);
+    b.setAttribute('aria-pressed',String(i===idx));
+  });
+  igSlides.forEach((s,i)=>s.classList.toggle('active',i===idx));
+  lucide.createIcons();
+}
+iptBtns.forEach((btn,i)=>{
+  btn.addEventListener('click',()=>activateSlide(i));
+  btn.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();activateSlide(i)}});
+});
+
+// ── DEMO FORM ───────────────────────────────────────────────
+const dform=document.getElementById('dform');
+dform&&dform.addEventListener('submit',e=>{
   e.preventDefault();const msg=document.getElementById('fmsg'),btn=e.target.querySelector('[type=submit]');
   if(!document.getElementById('em').value.includes('@')){msg.style.display='block';msg.style.color='var(--err)';msg.textContent='Please enter a valid work email.';return}
   btn.textContent='Sending...';btn.disabled=true;
-  setTimeout(()=>{msg.style.display='block';msg.style.color='var(--ok)';msg.textContent='✓ Thank you! We\'ll reach out within 24 hours.';btn.textContent='Submitted ✓';btn.style.background='var(--ok)';btn.style.boxShadow='0 4px 20px rgba(16,185,129,.3)'},1200);
+  setTimeout(()=>{msg.style.display='block';msg.style.color='var(--ok)';msg.textContent='Thank you! We will reach out within 24 hours.';btn.textContent='Submitted!';btn.style.background='var(--ok)'},1200);
 });
 
-// ACCESSIBILITY WIDGET
-const abtn=document.getElementById('abtn'),apanel=document.getElementById('apanel');let aop=false;
-function oA(o){aop=o;apanel.classList.toggle('open',o);abtn.setAttribute('aria-expanded',o);if(o)setTimeout(()=>document.getElementById('aclose').focus(),100);else abtn.focus()}
-abtn.addEventListener('click',()=>oA(!aop));
-document.getElementById('aclose').addEventListener('click',()=>oA(false));
-document.getElementById('ahide').addEventListener('click',()=>{oA(false);abtn.style.display='none'});
-apanel.addEventListener('keydown',e=>{if(e.key==='Escape')oA(false)});
-document.addEventListener('keydown',e=>{if(e.altKey&&e.key==='a'){e.preventDefault();oA(!aop)}});
+// ══════════════════════════════════════════════════════════
+//  ACCESSIBILITY WIDGET — All functions working (Change 4)
+// ══════════════════════════════════════════════════════════
+const abtn=document.getElementById('abtn'),apanel=document.getElementById('apanel');
+let aOpen=false;
+function oA(o){aOpen=o;apanel&&apanel.classList.toggle('open',o);abtn&&abtn.setAttribute('aria-expanded',o);if(o)setTimeout(()=>{const c=document.getElementById('aclose');c&&c.focus()},80);else abtn&&abtn.focus()}
+abtn&&abtn.addEventListener('click',()=>oA(!aOpen));
+document.getElementById('aclose')&&document.getElementById('aclose').addEventListener('click',()=>oA(false));
+document.getElementById('ahide')&&document.getElementById('ahide').addEventListener('click',()=>{oA(false);if(abtn)abtn.style.display='none'});
+apanel&&apanel.addEventListener('keydown',e=>{if(e.key==='Escape')oA(false)});
+document.addEventListener('keydown',e=>{if(e.altKey&&e.key==='a'){e.preventDefault();oA(!aOpen)}});
 
-function setOn(id,on){const el=document.getElementById(id);el.classList.toggle('on',on);el.setAttribute('aria-pressed',on)}
-function slPct(sl,min,max){return((sl.value-min)/(max-min)*100).toFixed(0)+'%'}
+function setOn(id,on){const el=document.getElementById(id);if(el){el.classList.toggle('on',on);el.setAttribute('aria-pressed',String(on))}}
+function addStyle(id,css){const old=document.getElementById(id);if(old)old.remove();const s=document.createElement('style');s.id=id;s.textContent=css;document.head.appendChild(s);return s}
+function slUpdate(sl){if(!sl)return;const min=parseFloat(sl.min),max=parseFloat(sl.max),val=parseFloat(sl.value);sl.style.setProperty('--pct',((val-min)/(max-min)*100).toFixed(1)+'%')}
+function togItem(id,fn){const el=document.getElementById(id);if(!el)return;el.addEventListener('click',fn);el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();fn()}})}
 
-// Font size
+// 1. TEXT SIZE
 const fsEl=document.getElementById('sl-fs');
-fsEl.addEventListener('input',()=>{const v=fsEl.value;document.body.style.fontSize=v+'%';document.getElementById('sv-fs').textContent=(v/100).toFixed(2)+'x';document.getElementById('lfs').textContent='Text size '+(v/100).toFixed(2)+'x';fsEl.style.setProperty('--pct',slPct(fsEl,100,150));setOn('ai-fs',parseInt(v)>100)});
+function applyFontSize(v){
+  const vn=parseFloat(v);document.documentElement.style.fontSize=vn+'%';
+  const lbl=document.getElementById('lfs'),sv=document.getElementById('sv-fs');
+  if(sv)sv.textContent=(vn/100).toFixed(2)+'x';
+  if(lbl)lbl.textContent=vn>100?'Text size '+(vn/100).toFixed(2)+'x':'Bigger text';
+  slUpdate(fsEl);setOn('ai-fs',vn>100);
+}
+const aifs=document.getElementById('ai-fs');
+aifs&&aifs.addEventListener('click',function(e){
+  if(e.target===fsEl||e.target.tagName==='INPUT')return;
+  const cur=parseFloat(fsEl.value);
+  if(cur===100){fsEl.value=120;applyFontSize(120)}else{fsEl.value=100;applyFontSize(100)}
+});
+fsEl&&fsEl.addEventListener('input',()=>applyFontSize(fsEl.value));
+fsEl&&fsEl.addEventListener('click',e=>e.stopPropagation());
 
-// Line height
+// 2. LINE HEIGHT
 const lhEl=document.getElementById('sl-lh');
-lhEl.addEventListener('input',()=>{const ls=[1,1.5,2],lh=ls[parseInt(lhEl.value)-1];document.body.style.lineHeight=lh;document.getElementById('sv-lh').textContent=lh+'x';document.getElementById('llh').textContent='Line height '+lh+'x';lhEl.style.setProperty('--pct',slPct(lhEl,1,3));setOn('ai-lh',parseInt(lhEl.value)>1)});
+function applyLineHeight(v){
+  const vi=parseInt(v);const lhv={1:1.6,2:2.0,3:2.6},lhn={1:'Normal',2:'1.5x',3:'Double'};
+  document.querySelectorAll('p,li,.ssub,.fdesc,.pdesc,.perdesc,.stepdesc,.tq,.iptd,.hsub').forEach(el=>el.style.lineHeight=lhv[vi]);
+  const sv=document.getElementById('sv-lh'),lbl=document.getElementById('llh');
+  if(sv)sv.textContent=lhn[vi];if(lbl)lbl.textContent=vi>1?'Line height '+lhn[vi]:'Line height';
+  slUpdate(lhEl);setOn('ai-lh',vi>1);
+}
+const ailh=document.getElementById('ai-lh');
+ailh&&ailh.addEventListener('click',function(e){
+  if(e.target===lhEl||e.target.tagName==='INPUT')return;
+  const cur=parseInt(lhEl.value);
+  if(cur===1){lhEl.value=2;applyLineHeight(2)}else{lhEl.value=1;applyLineHeight(1)}
+});
+lhEl&&lhEl.addEventListener('input',()=>applyLineHeight(lhEl.value));
+lhEl&&lhEl.addEventListener('click',e=>e.stopPropagation());
 
-// Contrast
-const ctEl=document.getElementById('sl-ct'),ctLbls=['Normal','Light contrast','High contrast'];
-ctEl.addEventListener('input',()=>{const v=parseInt(ctEl.value),lbl=ctLbls[v-1];document.getElementById('sv-ct').textContent=lbl;document.getElementById('lct').textContent=lbl;ctEl.style.setProperty('--pct',slPct(ctEl,1,3));if(v===3)document.body.style.filter='contrast(1.5) brightness(1.1)';else if(v===2)document.body.style.filter='contrast(1.2)';else document.body.style.filter='';setOn('ai-ct',v>1)});
+// 3. TEXT ALIGN
+let taOn=false;
+function applyTA(){taOn=!taOn;document.querySelectorAll('p,li,.ssub,.fdesc,.perdesc,.stepdesc,.tq,.iptd,.hsub').forEach(el=>el.style.textAlign=taOn?'left':'');setOn('ai-ta',taOn)}
+togItem('ai-ta',applyTA);
 
-// Toggles
-function tog(id,fn){const el=document.getElementById(id);function act(){fn(el)}el.addEventListener('click',act);el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();act()}})}
-let taOn=false;tog('ai-ta',()=>{taOn=!taOn;document.body.style.textAlign=taOn?'left':'';setOn('ai-ta',taOn)});
-let rfOn=false;tog('ai-rf',()=>{rfOn=!rfOn;document.body.style.fontFamily=rfOn?'Georgia,serif':'';setOn('ai-rf',rfOn)});
-let gsOn=false;tog('ai-gs',()=>{gsOn=!gsOn;document.body.style.filter=gsOn?'grayscale(100%)':'';setOn('ai-gs',gsOn)});
-let hiOn=false;tog('ai-hi',()=>{hiOn=!hiOn;document.querySelectorAll('img').forEach(img=>img.style.visibility=hiOn?'hidden':'');setOn('ai-hi',hiOn)});
-let paStyle=null;tog('ai-pa',()=>{paStyle?paStyle.remove():null;paStyle=paStyle?null:Object.assign(document.createElement('style'),{id:'pas',textContent:'*,*::before,*::after{animation-play-state:paused!important;transition:none!important}'});if(!paStyle){document.getElementById('pas')?.remove();paStyle=null}else document.head.appendChild(paStyle);setOn('ai-pa',!!document.getElementById('pas'))});
-let hlStyle=null;tog('ai-hl',()=>{if(hlStyle){hlStyle.remove();hlStyle=null}else{hlStyle=Object.assign(document.createElement('style'),{textContent:'a{outline:2px solid #EB2F96!important;outline-offset:2px!important;text-decoration:underline!important}'});document.head.appendChild(hlStyle)}setOn('ai-hl',!!hlStyle)});
+// 4. READABLE FONT
+let rfOn=false;
+function applyRF(){rfOn=!rfOn;document.body.style.fontFamily=rfOn?'Georgia,serif':'';setOn('ai-rf',rfOn)}
+togItem('ai-rf',applyRF);
+
+// 5. CONTRAST
+const ctEl=document.getElementById('sl-ct');
+let ctStyle=null;
+function applyContrast(v){
+  const vi=parseInt(v);const cln={1:'Normal',2:'Light contrast',3:'High contrast'};
+  if(ctStyle){ctStyle.remove();ctStyle=null}
+  if(vi===2)ctStyle=addStyle('ct-style','html{filter:contrast(1.3) brightness(1.06)!important}');
+  else if(vi===3)ctStyle=addStyle('ct-style','html{filter:contrast(1.7) brightness(1.15) saturate(0.7)!important}');
+  const sv=document.getElementById('sv-ct'),lbl=document.getElementById('lct');
+  if(sv)sv.textContent=cln[vi];if(lbl)lbl.textContent=cln[vi];
+  slUpdate(ctEl);setOn('ai-ct',vi>1);
+}
+const aict=document.getElementById('ai-ct');
+aict&&aict.addEventListener('click',function(e){
+  if(e.target===ctEl||e.target.tagName==='INPUT')return;
+  const cur=parseInt(ctEl.value);
+  if(cur===1){ctEl.value=2;applyContrast(2)}else{ctEl.value=1;applyContrast(1)}
+});
+ctEl&&ctEl.addEventListener('input',()=>applyContrast(ctEl.value));
+ctEl&&ctEl.addEventListener('click',e=>e.stopPropagation());
+
+// 6. GRAYSCALE
+let gsOn=false,gsStyle=null;
+function applyGS(){gsOn=!gsOn;if(gsOn)gsStyle=addStyle('gs-style','html{filter:grayscale(100%)!important}');else{gsStyle&&gsStyle.remove();gsStyle=null}setOn('ai-gs',gsOn)}
+togItem('ai-gs',applyGS);
+
+// 7. HIDE IMAGES
+let hiOn=false;
+function applyHI(){hiOn=!hiOn;document.querySelectorAll('img').forEach(img=>img.style.visibility=hiOn?'hidden':'visible');setOn('ai-hi',hiOn)}
+togItem('ai-hi',applyHI);
+
+// 8. PAUSE ANIMATIONS
+let paOn=false,paStyle=null;
+function applyPA(){paOn=!paOn;if(paOn)paStyle=addStyle('pa-style','*,*::before,*::after{animation-play-state:paused!important;transition-duration:0.01ms!important}');else{paStyle&&paStyle.remove();paStyle=null}setOn('ai-pa',paOn)}
+togItem('ai-pa',applyPA);
+
+// 9. HIGHLIGHT LINKS — yellow
+let hlOn=false,hlStyle=null;
+function applyHL(){hlOn=!hlOn;if(hlOn)hlStyle=addStyle('hl-style','a{background:#FFFF00!important;color:#111!important;text-decoration:underline!important;-webkit-text-fill-color:#111!important;border-radius:2px!important}');else{hlStyle&&hlStyle.remove();hlStyle=null}setOn('ai-hl',hlOn)}
+togItem('ai-hl',applyHL);
+
+// 10. READING MASK
 const rmask=document.getElementById('rmask');let rmOn=false;
-function moveMask(e){rmask.style.top=(e.clientY-30)+'px'}
-tog('ai-rm',()=>{rmOn=!rmOn;rmask.style.display=rmOn?'block':'none';rmOn?document.addEventListener('mousemove',moveMask):document.removeEventListener('mousemove',moveMask);setOn('ai-rm',rmOn)});
-let foStyle=null;tog('ai-fo',()=>{if(foStyle){foStyle.remove();foStyle=null}else{foStyle=Object.assign(document.createElement('style'),{textContent:'*:focus{outline:3px solid #722ED1!important;outline-offset:3px!important}'});document.head.appendChild(foStyle)}setOn('ai-fo',!!foStyle)});
-let psOn=false;tog('ai-ps',()=>{psOn=!psOn;psOn?buildPSP():closePSP();setOn('ai-ps',psOn)});
-function buildPSP(){const p=document.getElementById('psp'),l=document.getElementById('psplist');l.innerHTML='';document.querySelectorAll('h1,h2,h3,h4,h5,h6').forEach(h=>{const lv=parseInt(h.tagName[1]),a=document.createElement('a');a.href='#';a.textContent=h.textContent.trim().slice(0,50);a.style.cssText=`display:block;padding:5px ${4+(lv-1)*14}px;font-size:${.84-(lv-1)*.03}rem;font-weight:${lv<=2?700:500};color:var(--t${lv<=2?1:2});border-radius:6px;text-decoration:none;transition:background .15s`;a.addEventListener('click',e=>{e.preventDefault();h.scrollIntoView({behavior:'smooth'})});a.addEventListener('mouseover',()=>a.style.background='var(--elev)');a.addEventListener('mouseout',()=>a.style.background='');l.appendChild(a)});p.style.display='block'}
-function closePSP(){document.getElementById('psp').style.display='none';psOn=false;setOn('ai-ps',false)}
+function moveMask(e){if(rmask)rmask.style.top=(e.clientY-28)+'px'}
+function applyRM(){rmOn=!rmOn;if(rmask)rmask.style.display=rmOn?'block':'none';if(rmOn)document.addEventListener('mousemove',moveMask);else document.removeEventListener('mousemove',moveMask);setOn('ai-rm',rmOn)}
+togItem('ai-rm',applyRM);
+
+// 11. OUTLINE FOCUS
+let foOn=false,foStyle=null;
+function applyFO(){foOn=!foOn;if(foOn)foStyle=addStyle('fo-style','*:focus,*:focus-visible{outline:3px solid #722ED1!important;outline-offset:3px!important}');else{foStyle&&foStyle.remove();foStyle=null}setOn('ai-fo',foOn)}
+togItem('ai-fo',applyFO);
+
+// 12. PAGE STRUCTURE
+let psOn=false;
+function applyPS(){psOn=!psOn;if(psOn)buildPSP();else closePSP();setOn('ai-ps',psOn)}
+togItem('ai-ps',applyPS);
+function buildPSP(){
+  const p=document.getElementById('psp'),l=document.getElementById('psplist');
+  if(!p||!l)return;l.innerHTML='';
+  document.querySelectorAll('h1,h2,h3').forEach(h=>{
+    const lv=parseInt(h.tagName[1]),a=document.createElement('a');
+    a.href='#';a.textContent=h.textContent.trim().slice(0,55);
+    a.style.cssText='display:block;padding:5px '+(4+(lv-1)*12)+'px;font-size:'+(0.84-(lv-1)*0.04)+'rem;font-weight:'+(lv===1?800:lv===2?700:500)+';color:var(--t'+(lv===1?1:2)+');border-radius:6px;text-decoration:none;margin-bottom:2px';
+    a.addEventListener('click',e=>{e.preventDefault();h.scrollIntoView({behavior:'smooth'})});
+    a.addEventListener('mouseover',()=>a.style.background='var(--elev)');
+    a.addEventListener('mouseout',()=>a.style.background='');
+    l.appendChild(a);
+  });
+  p.style.display='block';lucide.createIcons();
+}
+function closePSP(){const p=document.getElementById('psp');if(p)p.style.display='none';psOn=false;setOn('ai-ps',false)}
 window.closePSP=closePSP;
 
-// Reset all
-document.getElementById('areset').addEventListener('click',()=>{
-  document.body.style.fontSize='';fsEl.value=100;fsEl.style.setProperty('--pct','0%');document.getElementById('sv-fs').textContent='1x';document.getElementById('lfs').textContent='Bigger text';setOn('ai-fs',false);
-  document.body.style.lineHeight='';lhEl.value=1;lhEl.style.setProperty('--pct','0%');document.getElementById('sv-lh').textContent='1x';document.getElementById('llh').textContent='Line height';setOn('ai-lh',false);
-  document.body.style.textAlign='';taOn=false;setOn('ai-ta',false);
-  document.body.style.fontFamily='';rfOn=false;setOn('ai-rf',false);
-  ctEl.value=1;ctEl.style.setProperty('--pct','0%');document.getElementById('sv-ct').textContent='Normal';document.getElementById('lct').textContent='Contrast';document.body.style.filter='';setOn('ai-ct',false);
-  gsOn=false;setOn('ai-gs',false);
+// RESET ALL
+document.getElementById('areset')&&document.getElementById('areset').addEventListener('click',()=>{
+  document.documentElement.style.fontSize='';if(fsEl){fsEl.value=100;slUpdate(fsEl)}
+  const lfsEl=document.getElementById('lfs');if(lfsEl)lfsEl.textContent='Bigger text';
+  const svfs=document.getElementById('sv-fs');if(svfs)svfs.textContent='1x';setOn('ai-fs',false);
+  document.querySelectorAll('p,li,.ssub,.fdesc,.perdesc,.stepdesc,.tq,.iptd,.hsub').forEach(el=>{el.style.lineHeight='';el.style.textAlign=''});
+  if(lhEl){lhEl.value=1;slUpdate(lhEl)}const llh=document.getElementById('llh');if(llh)llh.textContent='Line height';const svlh=document.getElementById('sv-lh');if(svlh)svlh.textContent='Normal';setOn('ai-lh',false);
+  taOn=false;setOn('ai-ta',false);
+  rfOn=false;document.body.style.fontFamily='';setOn('ai-rf',false);
+  if(ctStyle){ctStyle.remove();ctStyle=null}if(ctEl){ctEl.value=1;slUpdate(ctEl)}const lct=document.getElementById('lct');if(lct)lct.textContent='Contrast';const svct=document.getElementById('sv-ct');if(svct)svct.textContent='Normal';setOn('ai-ct',false);
+  gsOn=false;if(gsStyle){gsStyle.remove();gsStyle=null}setOn('ai-gs',false);
   hiOn=false;document.querySelectorAll('img').forEach(img=>img.style.visibility='');setOn('ai-hi',false);
-  document.getElementById('pas')?.remove();setOn('ai-pa',false);
-  if(hlStyle){hlStyle.remove();hlStyle=null}setOn('ai-hl',false);
-  rmOn=false;rmask.style.display='none';document.removeEventListener('mousemove',moveMask);setOn('ai-rm',false);
-  if(foStyle){foStyle.remove();foStyle=null}setOn('ai-fo',false);
+  paOn=false;if(paStyle){paStyle.remove();paStyle=null}setOn('ai-pa',false);
+  hlOn=false;if(hlStyle){hlStyle.remove();hlStyle=null}setOn('ai-hl',false);
+  rmOn=false;if(rmask)rmask.style.display='none';document.removeEventListener('mousemove',moveMask);setOn('ai-rm',false);
+  foOn=false;if(foStyle){foStyle.remove();foStyle=null}setOn('ai-fo',false);
   closePSP();
 });
 </script>
