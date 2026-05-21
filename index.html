@@ -375,7 +375,7 @@ body::after{content:'';position:fixed;inset:0;z-index:9999;pointer-events:none;b
 .asl::-webkit-slider-thumb{-webkit-appearance:none;width:14px;height:14px;border-radius:50%;background:var(--purple);cursor:pointer}
 .asl:focus-visible{outline:2px solid var(--purple);outline-offset:2px}
 .aslv{font-size:.6rem;font-weight:700;color:var(--t3);min-width:30px;text-align:right}
-.aftr{padding:10px 16px;border-top:1px solid var(--bd);display:flex;align-items:center;justify-content:flex-end;gap:6px;font-size:.68rem;color:var(--t3)}
+.aftr{padding:10px 16px;border-top:1px solid var(--bd);display:flex;align-items:center;justify-content:center}
 .afe{display:flex;align-items:center;gap:4px}
 
 /* RESPONSIVE */
@@ -1149,7 +1149,12 @@ body::after{content:'';position:fixed;inset:0;z-index:9999;pointer-events:none;b
 
 <!-- ACCESSIBILITY WIDGET — matches screenshot exactly -->
 <button id="abtn" aria-label="Open accessibility options" aria-expanded="false">
-  <i data-lucide="accessibility" style="width:20px;height:20px;color:#fff"></i>
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <circle cx="12" cy="3" r="1.5"/>
+  <path d="M6 8l6 1 6-1"/>
+  <path d="M12 9v5"/>
+  <path d="M9 22l3-8 3 8"/>
+</svg>
 </button>
 
 <div id="apanel" role="dialog" aria-label="Accessibility options" aria-modal="true">
@@ -1222,7 +1227,6 @@ body::after{content:'';position:fixed;inset:0;z-index:9999;pointer-events:none;b
     </div>
   </div>
   <div class="aftr">
-    <span>Ally by</span>
     <svg width="14" height="14" viewBox="0 0 32 32" fill="none"><path d="M7.167 0C10.822 0 13.837 2.737 14.278 6.272H20.507C20.921 4.263 22.699 2.752 24.831 2.752C27.27 2.752 29.247 4.729 29.247 7.167C29.247 9.606 27.27 11.583 24.831 11.583C22.7 11.583 20.921 10.073 20.507 8.063H14.278C14.113 9.388 13.586 10.599 12.8 11.597L20.401 19.199C21.621 18.239 23.159 17.664 24.832 17.664C28.79 17.664 32 20.873 32 24.831C32 28.79 28.791 31.999 24.832 31.999C21.177 31.999 18.163 29.263 17.722 25.728H11.492C11.078 27.737 9.299 29.247 7.167 29.247C4.728 29.247 2.752 27.27 2.752 24.831C2.752 22.393 4.729 20.416 7.167 20.416C9.299 20.416 11.078 21.927 11.492 23.937H17.722C17.883 22.644 18.387 21.458 19.143 20.474L11.524 12.856C10.317 13.783 8.807 14.335 7.167 14.335C3.209 14.334 0 11.125 0 7.167C0.001 3.209 3.209 0.001 7.167 0Z" fill="url(#afg)"/><defs><linearGradient id="afg" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse"><stop stop-color="#EB2F96"/><stop offset="1" stop-color="#722ED1"/></linearGradient></defs></svg>
   </div>
 </div>
@@ -1353,7 +1357,13 @@ togItem('ai-ta',applyTA);
 
 // 4. READABLE FONT
 let rfOn=false;
-function applyRF(){rfOn=!rfOn;document.body.style.fontFamily=rfOn?'Georgia,serif':'';setOn('ai-rf',rfOn)}
+function applyRF(){
+  rfOn=!rfOn;
+  const ff=rfOn?'Georgia,"Times New Roman",serif':'';
+  document.body.style.fontFamily=ff;
+  document.querySelectorAll('h1,h2,h3,h4,h5,h6,.hh1,.stit,.pertit,.ftit,.ptit,.chtit,.dft,.pname').forEach(el=>el.style.fontFamily=ff);
+  setOn('ai-rf',rfOn);
+}
 togItem('ai-rf',applyRF);
 
 // 5. CONTRAST
@@ -1437,7 +1447,7 @@ document.getElementById('areset')&&document.getElementById('areset').addEventLis
   document.querySelectorAll('p,li,.ssub,.fdesc,.perdesc,.stepdesc,.tq,.iptd,.hsub').forEach(el=>{el.style.lineHeight='';el.style.textAlign=''});
   if(lhEl){lhEl.value=1;slUpdate(lhEl)}const llh=document.getElementById('llh');if(llh)llh.textContent='Line height';const svlh=document.getElementById('sv-lh');if(svlh)svlh.textContent='Normal';setOn('ai-lh',false);
   taOn=false;setOn('ai-ta',false);
-  rfOn=false;document.body.style.fontFamily='';setOn('ai-rf',false);
+  rfOn=false;document.body.style.fontFamily='';document.querySelectorAll('h1,h2,h3,h4,h5,h6,.hh1,.stit,.pertit,.ftit,.ptit,.chtit,.dft,.pname').forEach(el=>el.style.fontFamily='');setOn('ai-rf',false);
   if(ctStyle){ctStyle.remove();ctStyle=null}if(ctEl){ctEl.value=1;slUpdate(ctEl)}const lct=document.getElementById('lct');if(lct)lct.textContent='Contrast';const svct=document.getElementById('sv-ct');if(svct)svct.textContent='Normal';setOn('ai-ct',false);
   gsOn=false;if(gsStyle){gsStyle.remove();gsStyle=null}setOn('ai-gs',false);
   hiOn=false;document.querySelectorAll('img').forEach(img=>img.style.visibility='');setOn('ai-hi',false);
